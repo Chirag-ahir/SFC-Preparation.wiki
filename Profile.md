@@ -2,13 +2,13 @@ Definition: Profile is a collection of permission and settings that determines w
 
 Things you can control using Profile:<br>
 - Page Layouts<br>
+- Standard Object Permissions (Read | Create | Edit | Delete | View All | Modify All)<br>
 - Field-Level Security (Read Access | Edit Access) <br>
 - Custom App Settings (Visible | Default)<br>
 - Tab Settings (Tab Hidden | Default Off | Default On) <br>
 - Record Type Settings<br>
 - Administrative Permissions<br>
 - General User Permissions<br>
-- Standard Object Permissions (Read | Create | Edit | Delete | View All | Modify All)<br>
 - Session Settings<br>
 - Password Policies<br>
 - Login Hours<br>
