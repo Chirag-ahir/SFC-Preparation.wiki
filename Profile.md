@@ -15,5 +15,5 @@ Things you can control using Profile:<br>
 - Login IP Ranges
 
 Important points about profile:<br>
-- One user only assigned to one profile but a single profile can be assigned to multiple users<br>
+- One user only assigned to single profile but a single profile can be assigned to multiple users<br>
 - You can not customize anything in standard profile<br>
