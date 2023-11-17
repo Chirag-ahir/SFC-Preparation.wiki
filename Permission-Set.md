@@ -4,4 +4,4 @@ Definition: Permission sets are collection of setting and permissions which give
 
 
 Things you can control using permission set:<br>
-- Field level security
+- Field level security (Read Access | Edit Access)<br>
