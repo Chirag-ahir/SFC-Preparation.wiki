@@ -1,4 +1,4 @@
-Definition: Permission set is a collection of settings and permissions that gives user additional access from the access that they have received from profile. 
+Definition: Permission sets are collection of setting and permissions which give a user additional access from the access that they have already got from their profile.
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/215e042a-2245-4747-980d-bea694683e2b)
 
