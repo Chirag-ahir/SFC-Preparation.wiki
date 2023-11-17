@@ -1,0 +1,13 @@
+Things you can control using user record page:<br>
+- Alias (Required)<br>
+- Email (Required)<br>
+- First Name<br>
+- Last Name (Required)<br>
+- Locale setting<br>
+- Login History<br>
+- Mailing address<br>
+- Nickname (Required)<br>
+- Profile (Required)<br>
+- Permission Set Assignments<br>
+- Username (Required)<br>
+- User License (Required)<br>
