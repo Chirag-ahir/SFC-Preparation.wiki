@@ -2,6 +2,11 @@ Definition: Permission sets are collection of setting and permissions which give
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/215e042a-2245-4747-980d-bea694683e2b)
 
+Object Settings:<br>
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/3e2bbac9-0589-4f75-8052-49eb4f9e5d45)
+
+
 
 Things you can control using permission set:<br>
 - Object permission - Field level security (Read | Create | Edit | Delete | View all | Modify all | Read Access | Edit Access)<br>
@@ -10,5 +15,7 @@ Things you can control using permission set:<br>
 - Apex class access<br>
 - App setting<br>
 
-Single user can be assigned to multiple permission set, single permission set can be assigned to multiple users.<br>
-Permission sets are based on license type but not compulsory once license assigned can not be removed from permsision set<br> 
+- Single user can be assigned to multiple permission set, single permission set can be assigned to multiple users.<br>
+- Permission sets are based on license type but not compulsory once license assigned can not be removed from permsision set<br> 
+- We can not control page layout assignments using permission sets<br>
+- Permission sets with no license selected don't include all possible permission and settings
