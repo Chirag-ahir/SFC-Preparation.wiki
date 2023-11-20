@@ -15,5 +15,7 @@ Things you can control using Profile:<br>
 - Tab Settings (Tab Hidden | Default Off | Default On)
 
 Important points about profile:<br>
-- One user only assigned to single profile but a single profile can be assigned to multiple users<br>
+- Single user only assigned to single profile but a single profile can be assigned to multiple users<br>
 - You can not customize anything in standard profile<br>
+- Every profile should have atleast one visible app<br>
+- View all and Modify all option in object level security is not available for ideas, pricebooks, article types and products
