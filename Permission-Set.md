@@ -16,6 +16,6 @@ Apex class access<br>
 App setting<br>
 
 - Single user can be assigned to multiple permission set, single permission set can be assigned to multiple users.<br>
-- Permission sets are based on license type but not compulsory once license assigned can not be removed from permsision set<br> 
+- Permission sets based on license type but not compulsory once license assigned can not be removed from permission set<br> 
 - We can not control page layout assignments using permission sets<br>
 - Permission sets with no license selected don't include all possible permission and settings
