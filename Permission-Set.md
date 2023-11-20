@@ -10,10 +10,10 @@ Object Settings:<br>
 
 Things you can control using permission set:<br>
 - Object permission - Field level security (Read | Create | Edit | Delete | View all | Modify all | Read Access | Edit Access)<br>
-- Visual force page access<br>
-- Tab settings<br>
-- Apex class access<br>
-- App setting<br>
+- Visual force page access
+- Tab settings
+- Apex class access
+- App setting
 
 - Single user can be assigned to multiple permission set, single permission set can be assigned to multiple users.<br>
 - Permission sets are based on license type but not compulsory once license assigned can not be removed from permsision set<br> 
