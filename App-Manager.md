@@ -26,7 +26,7 @@ STEP5: Choose profile to whom you want to be this app available
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/95f98bec-426f-4e9f-a78a-a2da39567b4c)
 
-=============================================================================================================
+=================================================================================
 
 Manage App visibility: You hide certain apps from user by setting Custom App Settings (Visible & Default) at profile level. 
 
