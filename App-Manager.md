@@ -1,6 +1,6 @@
 The App Manager is your go-to place for managing apps for Lightning Experience. It shows all your connected apps and Salesforce apps. <br>
 
-<h5>Create new lightning app:</h5><br>
+- Create new lightning app:
 
 STEP1: Click on new lightning app and it will ask you for App name, Description, and App logo<br>
 
