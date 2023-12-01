@@ -56,8 +56,19 @@ The default limit for enable field tracking history is 20 fields per object.<br>
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/9aced062-c2ed-4d8e-8b87-d714538324ae)
 
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/4a3a9943-64fb-47dc-9e51-153675174cae)
 
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/f23ca3c8-eee1-4103-97dc-4180a3237d90)
 
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/c7f9831b-f5e0-416b-912f-63d96094e3f3)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/94d4dd16-e774-4b75-babd-eac34ea480d6)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/88e99493-4b0f-4f43-85cc-16e3c041a658)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/f95a17fe-097b-4b41-a847-094f6119f8eb)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e2af2c77-6a77-4370-98cc-12ea02b6a876)
 
 
 
