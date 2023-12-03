@@ -1,3 +1,5 @@
+Data import wizard is good to use when you have less then 50,000 records. 
+
 STEP1: Choose a object on which you want to import records
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/6bc31b9f-91d0-476c-a3b2-a3d33e269dc1)
