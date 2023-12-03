@@ -9,3 +9,6 @@ STEP2: Specify Evaluation criteria and rule criteria.
 STEP3: Add a workflow action for specified criteria.
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/008cec04-fc82-4f56-8eae-76a42cbceb03)
+
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/f6b28f7e-3f4d-4d68-9045-d34f01bd839f)
