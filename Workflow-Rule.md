@@ -1,0 +1,11 @@
+STEP1: Select object on which you want to create workflow rule
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/d8f4bcbd-2a1a-47d7-a71c-1158b18d3028)
+
+STEP2: Specify Evaluation criteria and rule criteria.
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/1336bcaa-458e-4bf3-bbc1-070854e2f385)
+
+STEP3: Add a workflow action for specified criteria.
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/008cec04-fc82-4f56-8eae-76a42cbceb03)
