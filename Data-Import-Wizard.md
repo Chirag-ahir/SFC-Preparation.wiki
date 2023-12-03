@@ -1,4 +1,4 @@
-Data import wizard is good to use when you have less then 50,000 records. 
+Data import wizard is good to use when you have less than 50,000 records. 
 
 STEP1: Choose a object on which you want to import records
 
