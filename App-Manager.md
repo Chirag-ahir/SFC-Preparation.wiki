@@ -32,4 +32,14 @@ Manage App visibility: You hide certain apps from user by setting Custom App Set
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e17b69a4-fc9c-4f06-933d-d00d7bc18a9d)
 
+=================================================================================
+
+You can create three types of lightning page using app builder<br>
+- App page<br>
+- Home page<br>
+- Record page<br>
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/bc19100e-9b80-4d02-ad9d-6afe755d0831)
+
+
 
