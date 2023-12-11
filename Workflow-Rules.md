@@ -1,3 +1,11 @@
+Workflows are older approach in the salesforce. In current time people using flows everywhere.
+
+Workflow supports below four actions:<br>
+- Field update<br>
+- Email alert<br>
+- Task creation<br>
+- Outbound message
+
 STEP1: Select object on which you want to create workflow rule
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/d8f4bcbd-2a1a-47d7-a71c-1158b18d3028)
