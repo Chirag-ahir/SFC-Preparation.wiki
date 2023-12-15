@@ -80,8 +80,9 @@ The default limit for enable field tracking history is 20 fields per object.<br>
 
 ![WhatsApp Image 2023-12-04 at 12 50 13_54781a1b](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/b5b9cea7-c13f-4bd2-be59-3e33d636d5f3)
 
+![WhatsApp Image 2023-12-15 at 11 46 20_01e93777](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/3c20e899-89ed-478f-8ada-e4b714c36519)
 
-
-
+What are different types of chatter groups we have in salesforce?<br>
+![WhatsApp Image 2023-12-15 at 13 58 35_48326ecb](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/39111ea2-d5a2-48f4-8e49-d9015a722bec)
 
 
