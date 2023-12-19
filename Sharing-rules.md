@@ -1,4 +1,23 @@
 Sharing rule is a third level in record level security. Sharing rules helps us to open up access for records with Roles, Roles and Sub-ordinates and Public groups.
 
+Sharing rules are of two types:
+- Based on record owner
+- Based on criteria
+
 Shae record to another role using Sharing rule (Based on record owner):<br>
 https://youtu.be/OphMKt86TMY?si=Gl9gVbzi1GzCwiWs&t=2021 
+
+
+To access sharing rules for any object:-
+- STEP1: Go to Sharing Settings from quick find
+- STEP2: Select a object on which you want to create sharing rules
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/201cd4fa-8372-4a8d-9c4e-7ba81c3d96d1)
+
+- STEP3: Click new under sharing rules
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/b8dd44a5-f7a0-4a4c-816b-b6b23df12d86)
+
+- STEP4: Fill out required details as per your requirements
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/79fe8966-8f65-4cc5-a615-16e2e055793c)
