@@ -21,3 +21,10 @@ To access sharing rules for any object:-
 - STEP4: Fill out required details as per your requirements
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/79fe8966-8f65-4cc5-a615-16e2e055793c)
+
+
+<b><u>Consideration and Best practice for sharing rules</u></b>
+
+- You can define up to 300 sharing rules for each object including 50 criteria based sharing rules.<br>
+- You can't include high-volume portal users in sharing rules because they don't have roles, and can't be in public group.<br>
+- When you delete sharing rule 
