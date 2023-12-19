@@ -32,3 +32,7 @@ To access sharing rules for any object:-
 - When you delete sharing rule, the sharing access created by that rule will automatically deleted<br>
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/61c274ec-272e-4d59-abba-e056c25c163a)
+
+<b><u>QA:</u></b>
+Which objects cannot have sharing rules?<br>
+Objects controlled by parent
