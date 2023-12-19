@@ -1,4 +1,6 @@
-Sharing rule is a third level in record level security. Sharing rules helps us to open up access for records with Roles, Roles and Sub-ordinates and Public groups.
+Using role hierarchy information is visible only to its owners and users above them in the role hierarchy. Create sharing rules for other users who also require access. Sharing rule is a third level in record level security. Sharing rules helps us to open up access for records with Roles, Roles and Sub-ordinates and Public groups.<br>
+When you want to share a bunch of records between two Public groups or Roles then sharing rules comes into picture. <br>
+
 
 Sharing rules are of two types:
 - Based on record owner
