@@ -28,3 +28,5 @@ To access sharing rules for any object:-
 - You can define up to 300 sharing rules for each object including 50 criteria based sharing rules<br>
 - You can't include high-volume portal users in sharing rules because they don't have roles, and can't be in public group<br>
 - When you delete sharing rule, the sharing access created by that rule will automatically deleted<br>
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/61c274ec-272e-4d59-abba-e056c25c163a)
