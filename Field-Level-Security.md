@@ -1,10 +1,10 @@
 - Field level security is a part of data level security model in salesforce which controls whether a user can see and edit the value for a particular field on an object's record. 
 - We can control field level security in Profile and Permission sets.
 - You can define field-level security either of these ways.
-1. For multiple fields on a single permission set or profile.
-2. For a single field on all profiles (By using field accessibility)
+1. For multiple fields on a single permission set or profile.(By going to particular profile or permission set)
+2. For a single field on all profiles (By going to particular field)
 
-<b>Method 1:</b><br>
+<b>Method 1: By going to particular field</b><br>
 
 STEP1: Go to particular object field for which you want to set field level security
 
@@ -18,12 +18,23 @@ STEP3: Here you can set Visible and Read-Only permission according to different 
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/74f6b4d9-bc38-4128-81ae-539f3f1ec0b3)
 
-<b>Method 2:</b><br>
+<b>Method 2: By going to particular profile or permission set</b><br>
+
+STEP1: Go to particular profile on which you want to restrict field access<br>
+STEP2: Scroll down to the field accessibility section 
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/da4419dc-d8cd-4b86-a9b0-d91d2c68a3c0)
+
+STEP3: Select any standard or custom object for which you want to modify field level access and click on View
+
+STEP4: Here you can modify Read access and Edit access for all the fields on that object for selected profile 
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/1df4ad55-c8a3-405a-8f23-953c953c0394)
 
 
 <b><u>Consideration and Best practice for sharing rules</u></b>
-- You can not edit field visibility for standard objects and standard fields
-
+- You can not edit field level access for any standard fields
+- Field accessibility is a one place where you can modify all the field at once for all different profile.
 
 <b><u>QA:</u></b><br>
 What is the difference between Visible and Read Only?<br>
