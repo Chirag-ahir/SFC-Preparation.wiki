@@ -15,6 +15,11 @@ STEP3: Assign a page layout to that record type. Here you can specify different 
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/0bd2a679-ae40-42b9-aee3-cb01189cc1c8)
 
+STEP4: Click on save Record Type. Here you can modify available picklist values for that record type
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/bad1a7dc-b01a-48a8-bbd3-c598bfb97e7f)
+
+
 
 
 
