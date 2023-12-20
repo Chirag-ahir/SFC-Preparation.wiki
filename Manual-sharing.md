@@ -22,4 +22,4 @@ STEP5: Add Public Groups, Roles, Roles and Subordinates, Users as required
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/636240ff-4770-49f2-a182-4ddfab9e9edb)
 
-Choose the appropriate access level weather Read Only or Read/Write
+Choose the appropriate access level wheather Read Only or Read/Write
