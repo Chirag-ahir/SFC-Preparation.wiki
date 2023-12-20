@@ -20,7 +20,7 @@ STEP3: Here you can set Visible and Read-Only permission according to different 
 
 <b>Method 2: By going to particular profile or permission set</b><br>
 
-Method 2.1
+Method 2.1 (By using profile)
 
 STEP1: Go to particular profile on which you want to restrict field access<br>
 STEP2: Scroll down to the field accessibility section 
