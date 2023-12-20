@@ -20,6 +20,8 @@ STEP3: Here you can set Visible and Read-Only permission according to different 
 
 <b>Method 2: By going to particular profile or permission set</b><br>
 
+Method 2.1
+
 STEP1: Go to particular profile on which you want to restrict field access<br>
 STEP2: Scroll down to the field accessibility section 
 
@@ -30,6 +32,21 @@ STEP3: Select any standard or custom object for which you want to modify field l
 STEP4: Here you can modify Read access and Edit access for all the fields on that object for selected profile 
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/1df4ad55-c8a3-405a-8f23-953c953c0394)
+
+
+Method 2.2 - (By using Permission set)
+
+STEP1: Select any particular permission set on which you want to modify field level security and go to object settings
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ef3e30a5-5601-4217-bf7f-091d0be877e9)
+
+STEP2: Select the object on which you want to modify field level security 
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/424084f1-e948-43b3-9d40-941f5529c814)
+
+STEP3: Here you can modify Field Permissions by specifying Read Access and Edit Access for different fields on that object
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/c78e4299-580d-41c2-9d5d-8410e04e06a2)
 
 
 <b><u>Consideration and Best practice for sharing rules</u></b>
