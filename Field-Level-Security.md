@@ -22,6 +22,7 @@ STEP3: Here you can set Visible and Read-Only permission according to different 
 
 
 <b><u>Consideration and Best practice for sharing rules</u></b>
+- You can not edit field visibility for standard objects and standard fields
 
 
 <b><u>QA:</u></b><br>
