@@ -10,3 +10,5 @@ To add a Role in role hierarchy tap on Add Role in Role Hierarchy
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/31c5ec58-9011-4f50-99c9-af31ff7844a5)
 
+Revoke access of object shared with role hierarchy: https://youtu.be/Za3HvlSuTCs?si=n3pK9kgKBUjD6FwT&t=1353 
+
