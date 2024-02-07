@@ -6,6 +6,8 @@ To control sharing access using hierarchies for any custom object, enter Sharing
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/6e15295d-1571-4648-a5f1-0cf924120b05)
 
+You can disable Role hierarchy checkbox only for custom object, for standard object Role hierarchy enable by default. You can not disable Role hierarchy for standard objects. 
+
 To add a Role in role hierarchy tap on Add Role in Role Hierarchy
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/31c5ec58-9011-4f50-99c9-af31ff7844a5)
