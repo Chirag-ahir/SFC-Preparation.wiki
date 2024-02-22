@@ -7,3 +7,7 @@ You can create new path on any object by going to Setup > Quick find > Path sett
 For creating new path you will require <b>Record Type</b> and <b>Picklist field</b> for that object first.
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ef34e749-debc-4d3f-b6b7-814c20b4e081)
+
+In step 2 we can provide guidance for each picklist value and we can add 5 fields on each stage
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e2b228e7-b893-40c3-b2f9-cf640f6837e5)
