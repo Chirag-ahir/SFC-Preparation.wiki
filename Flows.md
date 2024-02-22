@@ -12,3 +12,5 @@ STEP3: Set Entry Conditions
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/96f05588-f6d7-4b4e-abd7-3af73c17b6dd)
 
+
+Flows are able to create, edit, and delete records in Salesforce, send emails, show relevant data and gather input from users, and generate outbound messages
