@@ -12,6 +12,7 @@ Things you can control using Profile:<br>
 - Record Type Settings<br>
 - Session Settings<br>
 - Standard Object Permissions (Read | Create | Edit | Delete | View All | Modify All)<br>
+- Custom Object Permissions (Read | Create | Edit | Delete | View All | Modify All)<br>
 - Tab Settings (Tab Hidden | Default Off | Default On)
 
 Important points about profile:<br>
