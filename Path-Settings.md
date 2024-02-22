@@ -3,4 +3,7 @@ Path is used to guide users through a predefined process, such as a sales proces
 
 Administrators can define the stages or steps of a process in the Path configuration. Each stage typically represents a key milestone or phase in the process. Administrators can specify the name, order, and other details of each stage.
 
+You can create new path on any object by going to Setup > Quick find > Path settings<br>
+For creating new path you will require <b>Record Type</b> and <b>Picklist field</b> for that object first.
+
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ef34e749-debc-4d3f-b6b7-814c20b4e081)
