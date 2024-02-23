@@ -1,3 +1,6 @@
+Path is a Lightning component that can be placed on Opportunities, Leads, Campaigns, Contracts, Orders, and even custom objects. If your org uses record types, adding Path is an added bonus to clearly show which record type the record belongs to, for example, a “New business” opportunity Path will look different to the “Renewal” Path.   
+
+Salesforce Path guides users through a series of stages and the expected actions at each stage.
 
 Path is used to guide users through a predefined process, such as a sales process, a service process, or any other custom business process. It provides a visual representation of the stages or steps in a process and allows users to see where they are in the process, what steps they need to complete, and what steps are next.
 
