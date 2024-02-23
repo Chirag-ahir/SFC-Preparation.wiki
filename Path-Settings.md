@@ -11,3 +11,7 @@ For creating new path you will require <b>Record Type</b> and <b>Picklist field<
 In step 2 we can provide guidance for each picklist value and we can add 5 fields on each stage
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e2b228e7-b893-40c3-b2f9-cf640f6837e5)
+
+In last stage you can activate your path 
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/691764bb-782e-4601-9867-ba1bebfb3540)
