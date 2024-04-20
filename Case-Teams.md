@@ -20,3 +20,9 @@ You can choose User, Contact, Customer Portal User and Partner User any one of t
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ca953ae0-6d36-4866-b556-a5eb04070d47)
 
 
+Bonus Point:-
+
+You can also create a Case Assignment Rule to add predefined case teams to new cases. 
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/9f5f1e93-dfcc-4fb9-9979-01ac1c70b1dd)
+
