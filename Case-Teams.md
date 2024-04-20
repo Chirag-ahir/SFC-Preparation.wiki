@@ -21,8 +21,7 @@ You can choose User, Contact, Customer Portal User and Partner User any one of t
 
 
 Bonus Point:-
-
-You can also create a Case Assignment Rule to add predefined case teams to new cases. 
+You can also create a Case Assignment Rule to add **predefined case teams** to new cases. 
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/9f5f1e93-dfcc-4fb9-9979-01ac1c70b1dd)
 
