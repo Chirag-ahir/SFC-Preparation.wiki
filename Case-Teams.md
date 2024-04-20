@@ -15,3 +15,8 @@ To setup Case teams:-
 
 You can choose User, Contact, Customer Portal User and Partner User any one of this in dropdown option. 
 
+**STEP3**: Now you can use case teams under related list of Cases where you can add case team into case. If Case Teams is not available under related lists add it from Page Layout.
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ca953ae0-6d36-4866-b556-a5eb04070d47)
+
+
