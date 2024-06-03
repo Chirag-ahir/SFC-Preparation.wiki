@@ -1,5 +1,7 @@
 Process Builder is a powerful automation tool in Salesforce that allows you to automate business processes using a graphical representation of your process as opposed to writing code. It provides a user-friendly interface to create automated workflows that can update records, send emails, post to Chatter, and more.
 
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/78b7cb62-025c-4a9f-8e41-becaf79ae702)
+
 Operations You Can Perform Using Process Builder
 
 * Create Records - You can create new records automatically based on criteria you define. For example, creating a follow-up task when a lead status changes to "Contacted".
