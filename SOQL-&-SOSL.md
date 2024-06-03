@@ -1,4 +1,4 @@
-## SOQL: Salesforce Object Query Language## 
+## SOQL: Salesforce Object Query Language
 
 SOQL is used to query data from Salesforce objects. It allows you to specify the fields, criteria, and order in which data should be returned.
 
@@ -11,7 +11,7 @@ Key Features:
 * Ordering: You can use ORDER BY to sort the results.
 * Relationships: You can query parent-to-child and child-to-parent relationships using dot notation and nested queries.
 
-## SOSL: Salesforce Object Search Language## 
+## SOSL: Salesforce Object Search Language
 
 SOSL is used to perform text searches in Salesforce. It allows you to search across multiple objects, fields, and records.
 
