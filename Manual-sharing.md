@@ -7,8 +7,8 @@
 - You can give two types of access using manual sharing: Read Only or Read/Write
 
 
-STEP1: Switch to salesforce classic mode
-STEP2: Go to object whom record you want to share with other user
+STEP1: Switch to salesforce classic mode<br>
+STEP2: Go to object whom record you want to share with other user<br>
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/ad4aa3f6-3640-49e9-b61a-9dc5f55dc5ec)
 
