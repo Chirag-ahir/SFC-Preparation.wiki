@@ -21,3 +21,11 @@ Operations You Can Perform Using Process Builder
 * Update Related Records - Update fields on related records. For example, updating the status of all child records when the parent record's status changes.
 
 * Quick Actions - Execute predefined quick actions such as logging a call, creating a new record, or updating a record.
+
+Example Use Cases
+* Lead Management: Automatically assign leads to sales representatives based on lead criteria, and send an email alert to the assigned representative.
+* Opportunity Management: Update the opportunity stage to "Closed Won" and post a congratulatory message on Chatter when a deal is closed.
+* Case Management: Automatically create a follow-up task and notify the case owner when a case is closed.
+* Customer Onboarding: Create new customer records and send a welcome email when a new account is created.
+* Approval Processes: Submit high-value contracts for approval automatically when certain conditions are met.
+* Field Updates: Update related records, such as updating all open opportunities when an account's status changes to "Inactive".
