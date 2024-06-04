@@ -17,9 +17,10 @@ Data vs MetaData: <br>
 --> When you make changes in sandbox<br>
 * Push MetaData to production<br>
 * Does not put data to production<br>
+
 If you create an account with name ABC in a sandbox, it will not push to Production<br>
 If you change a contact's email address in a sandbox, it will not push to Production<br>
-Addiding, Deleting, Editing records in sandbox, does not change records in other environments.
+Addiding, Deleting, Editing records in sandbox, does not change records in other environments. Because it's not good practice to change any live data.
 
 ## What is Sandbox?<br>
 A sandbox in Salesforce is a copy of your production environment that you can use for various purposes such as development, testing, and training without affecting the actual production data and applications. Sandboxes are isolated from your production environment, ensuring that any changes you make do not impact your live environment.
