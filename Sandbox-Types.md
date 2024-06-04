@@ -47,3 +47,6 @@ Create a sandbox: https://youtu.be/DzBc5SA1kyw?si=cgs34lJGuwr_YaH0<br>
 Create connection b/w sandbox & Prod: https://youtu.be/vJm3rsFts8U?si=Sj2FniM9TTa33t-k<br>
 Migrate changes from sandbox to prod using changeset: https://youtu.be/x7tMnA8lzjk?si=GwNR9Wd0OcgBxMxU<br>
 Change Set Playlist: https://www.youtube.com/watch?v=c4wGOMIYfEo&list=PLFNbZmUNjID5Wej5SE0ronnj5m61cJjS2 
+
+Number of sandbox per edition:<br>
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/f5a5c93a-773e-427d-a21f-119c185c2b87)
