@@ -69,3 +69,6 @@ Number of sandbox per edition:<br>
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/86535657-c10b-4b73-9bd5-a18bd8544ca8)
 
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/b49480be-3c48-44bd-984a-3bbdc1bd96b4)
+
+
