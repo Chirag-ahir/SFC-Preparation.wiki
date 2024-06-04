@@ -13,6 +13,7 @@ Data vs MetaData: <br>
 --> When you refresh your sandbox:<br>
 * Copies data into sandbox<br>
 * Copies MetaData into sandbox<br>
+
 --> When you make changes in sandbox<br>
 * Push MetaData to production<br>
 * Does not put data to production<br>
