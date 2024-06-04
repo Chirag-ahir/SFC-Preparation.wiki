@@ -7,6 +7,18 @@ Space consumed by records such as Accounts and Contacts.
 What is file storage?<br>
 Space consumed by documents, images or PDF Files.
 
+
+Data vs MetaData: <br>
+When you refresh your sandbox:
+* Copies data into sandbox
+* Copies MetaData into sandbox
+When you make changes in sandbox
+* Push MetaData to production
+* Does not put data to production
+If you create an account with name ABC in a sandbox, it will not push to Production<br>
+If you change a contact's email address in a sandbox, it will not push to Production<br>
+Addiding, Deleting, Editing records in sandbox, does not change records in other environments.
+
 ## What is Sandbox?<br>
 A sandbox in Salesforce is a copy of your production environment that you can use for various purposes such as development, testing, and training without affecting the actual production data and applications. Sandboxes are isolated from your production environment, ensuring that any changes you make do not impact your live environment.
 
