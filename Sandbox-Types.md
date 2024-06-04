@@ -49,4 +49,8 @@ Migrate changes from sandbox to prod using changeset: https://youtu.be/x7tMnA8lz
 Change Set Playlist: https://www.youtube.com/watch?v=c4wGOMIYfEo&list=PLFNbZmUNjID5Wej5SE0ronnj5m61cJjS2 
 
 Number of sandbox per edition:<br>
+
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/f5a5c93a-773e-427d-a21f-119c185c2b87)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/86535657-c10b-4b73-9bd5-a18bd8544ca8)
+
