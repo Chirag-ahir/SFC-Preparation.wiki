@@ -28,7 +28,7 @@ A sandbox in Salesforce is a copy of your production environment that you can us
 ## Salesforce provides several types of sandboxes, each serving different needs:<br>
 
 Developer Sandbox: This is a basic sandbox with a limited amount of storage. It's intended for individual use, mainly for development and testing purposes.
-* Available in Developer Edition<br>
+* Available in Professional Edition<br>
 * Refresh interval is 1 time in 1 day<br>
 * Storage capacity is 200 MB
 * No data from production
