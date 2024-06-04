@@ -9,10 +9,11 @@ Space consumed by documents, images or PDF Files.
 
 
 Data vs MetaData: <br>
-When you refresh your sandbox:<br>
+
+--> When you refresh your sandbox:<br>
 * Copies data into sandbox<br>
 * Copies MetaData into sandbox<br>
-When you make changes in sandbox<br>
+--> When you make changes in sandbox<br>
 * Push MetaData to production<br>
 * Does not put data to production<br>
 If you create an account with name ABC in a sandbox, it will not push to Production<br>
