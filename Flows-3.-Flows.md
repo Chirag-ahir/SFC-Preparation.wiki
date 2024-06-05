@@ -40,3 +40,11 @@ STEP3: Set Entry Conditions
 
 
 Flows are able to create, edit, and delete records in Salesforce, send emails, show relevant data and gather input from users, and generate outbound messages
+
+## Screen Flow:
+Screen Flows are a type of Flow in Salesforce that allows you to create guided, interactive processes for your users. Screen Flows are used to collect data from users through a series of screens. They can be triggered manually by users, embedded on record pages, or accessed through Lightning pages, apps, or components. Screen Flows are particularly useful for creating complex forms, multi-step wizards, or any interactive user process.
+
+Ex. you can create a user-friendly Screen Flow that simplifies the case creation process for support agents, ensuring that all necessary information is collected and recorded accurately. 
+
+## Record-Triggered Flow:
+Record-Triggered Flows in Salesforce are automated processes that are initiated when a record is created, updated, or deleted. These flows allow you to automate complex business processes without needing to write Apex code. They are part of Salesforce Flow, a powerful tool for implementing business logic.
