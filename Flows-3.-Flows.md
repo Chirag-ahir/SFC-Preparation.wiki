@@ -48,3 +48,22 @@ Ex. you can create a user-friendly Screen Flow that simplifies the case creation
 
 ## Record-Triggered Flow:
 Record-Triggered Flows in Salesforce are automated processes that are initiated when a record is created, updated, or deleted. These flows allow you to automate complex business processes without needing to write Apex code. They are part of Salesforce Flow, a powerful tool for implementing business logic.
+
+Ex. we can create a record-triggered flow to post closed case details to Chatter group whenever a Case's stage is changed to Closed.
+
+Simplified Steps:
+1. Create a new Record-Triggered Flow for Case.
+* Set the trigger to A record is updated.
+* Add a condition: Stage equals Closed.
+* Choose to run the flow Only when a record is updated to meet the condition requirements.
+2. Add Chatter Action:
+* Add a new Action element.
+* Select Post to Chatter.
+* Configure the post with:
+* Post To: This Record's Chatter Feed
+* Message: "The Case {![Case].CaseNumber} has been closed. Please check for further details."
+* Save and Activate:
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e966ff63-2676-41e3-9479-6182c900e6f7)
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/4b92c006-e463-464b-98b0-a9df6c1ea596)
