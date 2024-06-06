@@ -72,5 +72,5 @@ Simplified Steps:
 
 A Schedule-Triggered Flow in Salesforce is a type of flow that runs automatically at specified intervals. It is a powerful automation tool within Salesforce that allows users to schedule certain actions to occur at specific times without manual intervention. This can be particularly useful for tasks that need to be repeated regularly or actions that should be taken at a set time.
 
-Ex. we can create a schedule-triggered flow which ensures that opportunities that have been kept in the "Negotiation" stage for more than 30 days are automatically updated to "Closed - Lost," helping sales teams keep their pipeline data current and actionable. 
+Ex. we can create a schedule-triggered flow which ensures that opportunities that have been kept in the "Negotiation" stage for more than 30 days are automatically updated to "Closed - Lost," helping sales teams keep their pipeline data current and actionable. This schedule triggered flow will run everyday at 12:00 AM
 
