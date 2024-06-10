@@ -9,6 +9,10 @@ Lightning Web Components (LWC) are a modern framework for building custom user i
 * Scalability: Efficient state management and event-driven architecture enhance scalability and modularity.
 * Future-Proofing: Aligns with modern web standards, ensuring maintainability and readiness for future web technologies.
 
+_Important to remember:_
+Aura components can contain Lightning Web Components, but
+Lightning Web Components cannot contain Aura Components.
+
 What is data binding?<br>
 When you map your data from backend to frontend that's called data binding in LWC.
 
