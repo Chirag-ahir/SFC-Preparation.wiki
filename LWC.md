@@ -1,0 +1,1 @@
+Lightning Web Components (LWC) are a modern framework for building custom user interfaces in Salesforce applications. They are built using standard web technologies, such as HTML, CSS, and JavaScript, and offer a more efficient and performance-oriented way to develop web components compared to the older Aura framework.
