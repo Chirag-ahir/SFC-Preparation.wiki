@@ -22,7 +22,8 @@ Flows are powerful tools for automating business processes, collecting data, and
 
 <b>Database Operations</b>: Flows can perform various database operations like querying records, inserting records, updating records, etc.
 
-
+What is mean by bulkify a flow?<br>
+To bulkify a Flow means to design and optimize it to efficiently handle and process multiple records at once without hitting Salesforce's governor limits.
 
 We have six different types of flows in salesforce. 
 
