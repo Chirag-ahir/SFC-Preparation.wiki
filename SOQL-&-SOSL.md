@@ -29,3 +29,4 @@ Differences:
 * Use Cases: Use SOQL when you need to retrieve specific data and relationships. Use SOSL when you need to perform a text search across multiple objects and fields.
 
 
+SOSL Guide: https://mindmajix.com/sosl-of-salesforce
