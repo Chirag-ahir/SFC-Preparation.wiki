@@ -1,7 +1,8 @@
 - Visualforce is a framework that allows developers to build sophisticated custom user interfaces that can be hosted natively on force.com platform. 
 - It includes tag based markup language similar to HTML and a set of server side standard controller that makes basic database operations such as query.
 
-Developers can use Visualforce to create a Visualforce page definition. A page definition consists of two primary elements:<br>
-1. Visulaforce Markup<br>
-2. Visulaforce Controllers
+Visulaforce page consists of two primary elements, Developers can use Visualforce to create a Visualforce page definition.<br>
+
+1. **Visulaforce Markup:** It consists of Visulaforce tags, HTML, JS or any other web enabled code embedded within a single <apex:page>. The markup defines UI Components that should be included on the page and the way they should appear.<br>
+2. **Visulaforce Controller:** It is a set of instructions that specifies what happens when a user interacts with the components specified in associated Visulaforce markup such as "when a user clicks a button or link". It also provides access to the data that should be displayed in a page.
 
