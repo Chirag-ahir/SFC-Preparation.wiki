@@ -1,3 +1,7 @@
+Apex Hours Playlist: https://www.youtube.com/watch?v=68X85SxAU1g&list=PLaGX-30v1lh1e8roeCUumUEel5ukdPubj&ab_channel=SalesforceApexHours
+
+Apex Palylist Shrey: https://www.youtube.com/watch?v=IFX_lZhbP6A&list=PLWgzSrReOBh4JSM4CC5OGt1O8q26QCpz7&index=5&ab_channel=SalesforceHulk
+
 Run apex code in VS Code and connect with org: https://youtu.be/l_WKCX0hgXE?si=mjkDhgWGFRs3SKIu
 
 Features and Advantages of Apex: https://www.saasguru.co/features-of-salesforce-apex-programming-language/
