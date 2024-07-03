@@ -6,7 +6,7 @@ Apex Palylist Shrey: https://www.youtube.com/watch?v=IFX_lZhbP6A&list=PLWgzSrReO
 
 Run apex code in VS Code and connect with org: https://youtu.be/l_WKCX0hgXE?si=mjkDhgWGFRs3SKIu
 
-Features and Advantages of Apex: https://www.saasguru.co/features-of-salesforce-apex-programming-language/
+Features of Apex: https://www.saasguru.co/features-of-salesforce-apex-programming-language/
 
 ## Apex Governor Limits:
 
