@@ -42,3 +42,5 @@ Where can you write SOQL & SOSL?##
 2. You can use workbench also to generate SOQL & SOSL query
 
 https://workbench.developerforce.com/login.php
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/3c87e5dd-8950-4a49-b702-2e8132a7132f)
