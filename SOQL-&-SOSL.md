@@ -30,3 +30,15 @@ Differences:
 
 
 SOSL Guide: https://mindmajix.com/sosl-of-salesforce
+
+
+
+Where can you write SOQL & SOSL?## 
+
+1. You can write query in developer console of salesforce
+
+![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/2e6f836d-fde9-419d-ab37-62069a85bff0)
+
+2. You can use workbench also to generate SOQL & SOSL query
+
+https://workbench.developerforce.com/login.php
