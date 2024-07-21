@@ -1,0 +1,35 @@
+Step 1: Enable Omni-Channel.
+
+![image](https://github.com/user-attachments/assets/654ac166-b5b2-452b-822d-c3f2b1c2e242)
+
+Step 2: Create a new service channel.
+
+![image](https://github.com/user-attachments/assets/5948b923-0a0d-4a99-9927-f906b254f4e1)
+
+Step 3: Create routing configurations.
+
+![image](https://github.com/user-attachments/assets/89d2a67f-ca5f-4515-9fdb-4b2855aae8a9)
+
+Step 4: Assign routing configurations to queues while creating new Queue.
+
+![image](https://github.com/user-attachments/assets/bd32f2e5-7475-4c33-b490-e9cec428bb1d)
+
+Step 5: Create presence configurations. Here you can Specify capacity of agent and other settings.
+
+![image](https://github.com/user-attachments/assets/cc56e244-36bc-443e-99f1-f3ba98575774)
+
+Step 6: Create presence statuses. Here you can create a new status for your agents and assign it to existing channel.
+
+![image](https://github.com/user-attachments/assets/a92e3259-f3c6-4d84-b2d0-53de67edbfd6)
+
+Step 7: Add presence statuses to profiles. Go to service user profile edit page and make status available for them.
+
+![image](https://github.com/user-attachments/assets/df53a62e-18fc-41f6-8f07-7d4f40ea906b)
+
+![image](https://github.com/user-attachments/assets/53140018-d182-4749-a346-aba281910d7d)
+
+Step 8: Add the Omni-Channel box to the user interface (UI). Go to lightning app manager and edit service console, Add omni channel in utility items. You can add omni supervisor in a similar way to Navigation Items
+
+![image](https://github.com/user-attachments/assets/f16ec295-3ce4-4449-9531-5da2cf7b6be5)
+
+FAQ: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/service_presence_administrators.pdf
