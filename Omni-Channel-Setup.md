@@ -1,3 +1,6 @@
+Omni-Channel is a powerful customer service feature that helps route various types of work items (like cases, leads, chats, and tasks) to the most suitable, available agents in real time. It enables organizations to manage and balance their agents' workload efficiently by automatically distributing these items based on predefined routing rules and agent capacity.
+
+
 Step 1: Enable Omni-Channel.
 
 ![image](https://github.com/user-attachments/assets/654ac166-b5b2-452b-822d-c3f2b1c2e242)
