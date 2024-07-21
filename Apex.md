@@ -1,4 +1,7 @@
-Apex in Salesforce is a strongly typed object-oriented programming language used to write the code that is executed on the Salesforce.com platform. It is a language developed by salesforce.com, allowing developers to execute flow and transaction control statements on Salesforce servers in conjunction with calls to the API.
+Apex is a strongly typed object-oriented programming language used to write the code that is executed on the Salesforce.com platform. It is a language developed by salesforce.com, allowing developers to execute flow and transaction control statements on Salesforce servers in conjunction with calls to the API.
+
+Apex salesforce documentation: 
+https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers.htm
 
 Apex Hours Playlist: https://www.youtube.com/watch?v=68X85SxAU1g&list=PLaGX-30v1lh1e8roeCUumUEel5ukdPubj&ab_channel=SalesforceApexHours
 
