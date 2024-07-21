@@ -7,6 +7,8 @@ Space consumed by records such as Accounts and Contacts.
 What is file storage?<br>
 Space consumed by documents, images or PDF Files.
 
+What is Sandbox Template?<br>
+Sandbox templates allow you to pick specific objects and data to copy to your Full or Partial Copy sandbox to control the size and content of each sandbox
 
 Data vs MetaData: <br>
 
