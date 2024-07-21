@@ -32,4 +32,10 @@ Step 8: Add the Omni-Channel box to the user interface (UI). Go to lightning app
 
 ![image](https://github.com/user-attachments/assets/f16ec295-3ce4-4449-9531-5da2cf7b6be5)
 
-FAQ: https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/service_presence_administrators.pdf
+
+
+## Grant access of omni supervisor tab to system admin and supervisors only
+
+
+
+
