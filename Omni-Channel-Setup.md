@@ -36,6 +36,9 @@ Step 8: Add the Omni-Channel box to the user interface (UI). Go to lightning app
 
 ## Grant access of omni supervisor tab to system admin and supervisors only
 
+Go to service agent profile and make the tab visibility as default off of Omni Supervisor Tab
+
+![image](https://github.com/user-attachments/assets/759932f5-da02-4800-b12d-285a184b83dd)
 
 
-
+https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/service_presence_administrators.pdf
