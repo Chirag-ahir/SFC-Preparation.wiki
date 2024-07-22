@@ -11,6 +11,12 @@ To setup Case teams:-
 
 **STEP2**: Search for Predefined Case Teams and create a new team -> Add your team members into case team
 
+You can add below team member while defining new case teams:<br>
+- User<br>
+- Contact<br>
+- Customer Portal User<br>
+- Partner User<br>
+
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/1b23a857-cdf5-48ae-91d0-e55957024bb0)
 
 You can choose User, Contact, Customer Portal User and Partner User any one of this in dropdown option. 
