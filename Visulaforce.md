@@ -2,6 +2,7 @@
 - It includes tag based markup language similar to HTML and a set of server side standard controller that makes basic database operations such as query.
 
 Visualforce Playlist by Shrey: https://youtu.be/CrFdA3bEsuw?si=hSTesZVBm2u_kXTB
+Visualforce Playlist by SGTS: https://www.youtube.com/live/9CdGc5ewogs?si=RF9l_J7ik-U1zs3B
 
 Visulaforce page consists of two primary elements, Developers can use Visualforce to create a Visualforce page definition.<br>
 
