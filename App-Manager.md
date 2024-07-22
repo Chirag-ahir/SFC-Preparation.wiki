@@ -38,8 +38,11 @@ You can create three types of lightning page using app builder<br>
 - App page<br>
 - Home page<br>
 - Record page<br>
+- Embedded Service Page<br>
+- Voice Extension<br>
+- Omni Supervisor Page<br>
 
-![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/bc19100e-9b80-4d02-ad9d-6afe755d0831)
+![image](https://github.com/user-attachments/assets/05bb34f7-57e0-444f-b478-dd901df2d770)
 
 
 
