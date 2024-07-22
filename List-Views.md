@@ -2,7 +2,7 @@ A list view is a filtered list of records where you can view records for one obj
 
 [Create and Customize List Views - Trailhead - Salesforce](https://trailhead.salesforce.com/content/learn/modules/lex_customization/lex_customization_list)
 
-You can apply filters in list view.
+You can apply filters in list view. You can add max 20 filters in list views.
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/37949b41-7747-4e03-9cf5-7ecc828125ff)
 
