@@ -1,4 +1,4 @@
-OWD is a baseline level of access in your org
+OWD is a baseline level of access in your org. The OWD sharing model in Salesforce is fundamental to the platform’s data security framework. Also, it establishes the default access levels for each object within an organization, serving as the foundation upon which more granular access control can be built using other features such as role hierarchy, sharing rules, manual sharing, and field-level security.
 
 You can provide below access to any object using OWD:<br>
 - Private
