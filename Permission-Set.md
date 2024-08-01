@@ -20,3 +20,10 @@ App setting<br>
 - Permission sets based on license type but not compulsory once license assigned can not be removed from permission set<br> 
 - We can not control page layout assignments using permission sets<br>
 - Permission sets with no license selected don't include all possible permission and settings
+
+
+Permission sets are visible from the related list on the user’s record, Permission sets can simply be added and removed, from ‘Available Permission Sets’ to ‘Enabled Permission Sets’
+
+![image](https://github.com/user-attachments/assets/51d508f0-bd30-4002-ba7c-67b26c061732)
+
+
