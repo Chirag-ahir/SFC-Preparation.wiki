@@ -23,3 +23,17 @@ To use quote first enable it by going to Quote Settings -> Enable checkbox
 Once you create new quote “Quote Line Items” will be copy all products from “OpportunityLineIteams” and put it in. Only one quote can be synced with an opportunity at a time.
 
 List Price serves as the base reference price defined in the Pricebook, while the Sales Price is the adjusted final price that reflects the customer's actual cost after discounts or other pricing modifications. You can modify sales price. 
+
+## Product rules in CPQ:
+
+Product Rules in Salesforce CPQ ensures that the correct Product is displayed to the user. There are four
+kinds of Product Rules:
+
+- Validation Rules - Confirms that a quote's product combinations or quote line field values match
+predetermined conditions
+
+- Selection Rules - Automatically adds, removes, hides, enables, or disables options in a bundle
+
+- Filter Rules - Prefilters the products available to add to a bundle
+
+- Alert Rules - Guides and informs through messages during configuration or pricing
