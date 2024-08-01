@@ -1,4 +1,4 @@
-## CPQ
+## CPQ Adhoc
 
 - PricebookEntry is a Junction object between Product and Pricebook 
 - OpportunityProduct is a Junction object between opportunity and product
