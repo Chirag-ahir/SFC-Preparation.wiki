@@ -5,6 +5,8 @@
 - OpportunityProductLineItem is a junction object that links an Opportunity to a Product
 - QuoteLineItem is a junction object between Quote and Product (Max creation limit 200)
 
+Relationship between opportunity and product is many to many: OpportunityProduct or OpportunityLineItem
+
 One Pricebook is assigned to one opportunity but multiple opportunities can be assigned to one Pricebook
 One product can be assigned to multiple Pricebook and multiple Pricebook can be assigned to one product
 
