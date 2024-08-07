@@ -4,3 +4,6 @@ Welcome to the SFC-Preparation wiki!
 - CRT250: <a href="https://trailhead.salesforce.com/fr/credentials/marketingcloudadministrator">Salesforce Marketing Cloud Administrator</a>
 - CRT261: <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-service-cloud-consultant-credential">Salesforce Service Cloud Consultant Certificate</a>
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
+
+
+ERD (Enterprise Resource Diagram) Diagram Tool: https://online.visual-paradigm.com/
