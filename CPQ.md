@@ -1,8 +1,7 @@
 ## CPQ Adhoc
 
 - PricebookEntry is a Junction object between Product and Pricebook 
-- OpportunityProduct is a Junction object between opportunity and product
-- OpportunityProductLineItem is a junction object that links an Opportunity to a Product
+- OpportunityProduct (OpportunityProductLineItem) is a Junction object between Opportunity and Product
 - QuoteLineItem is a junction object between Quote and Product (Max creation limit 200)
 
 Relationship between opportunity and product is many to many: OpportunityProduct or OpportunityLineItem
