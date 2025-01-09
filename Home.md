@@ -6,6 +6,7 @@ Welcome to the SFC-Preparation wiki!
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
 - <a href="https://trailhead.salesforce.com/en/credentials/aiassociate">Salesforce AI Associate</a>
 - <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce AI Specialist</a>
+- <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Data-Cloud-Consultant-Exam-Guide">Salesforce Certified Data Cloud Consultant</a>
 
 
 ERD (Enterprise Resource Diagram) Diagram Tool: https://online.visual-paradigm.com/
