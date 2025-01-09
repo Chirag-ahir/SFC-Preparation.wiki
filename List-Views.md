@@ -10,3 +10,7 @@ We can share list view with Public Groups, Roles, Roles & Internal Subordinates
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/cdf04707-a90b-4eb3-8c78-84b2cecd0d7f)
 
+- You can display first 2000 records on list view page
+- You can add max 15 columns in the list view
+- Enhanced list view: list of records with same record type, so you can edit fields in list view. (Inline Editing)
+
