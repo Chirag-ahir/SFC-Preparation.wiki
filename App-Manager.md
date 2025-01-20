@@ -28,13 +28,13 @@ STEP5: Choose profile to whom you want to be this app available
 
 =================================================================================
 
-Manage App visibility: You hide certain apps from user by setting Custom App Settings (Visible & Default) at profile level. 
+Manage App visibility: You can hide certain apps from user by setting Custom App Settings (Visible & Default) at profile level. 
 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/e17b69a4-fc9c-4f06-933d-d00d7bc18a9d)
 
 =================================================================================
 
-You can create three types of lightning page using app builder<br>
+You can create six types of lightning page using app builder<br>
 - App page<br>
 - Home page<br>
 - Record page<br>
