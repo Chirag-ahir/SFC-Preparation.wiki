@@ -1,4 +1,4 @@
-Workflows are older approach in the salesforce. In current time people using flows everywhere.
+Workflow Rules is an automation tool used to automate the business processes such as email alert, field update, task creation and outbound message. Workflows are stored into workflow object.
 
 Workflow supports below four actions:<br>
 - Field update<br>
