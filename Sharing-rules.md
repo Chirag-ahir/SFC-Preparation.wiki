@@ -6,6 +6,7 @@ When you want to share a bunch of records between two Public groups or Roles the
 Sharing rules are of two types:
 - Based on record owner
 - Based on criteria
+- Guest user access, based on criteria
 
 Shae record to another role using Sharing rule (Based on record owner):<br>
 https://youtu.be/OphMKt86TMY?si=Gl9gVbzi1GzCwiWs&t=2021 
