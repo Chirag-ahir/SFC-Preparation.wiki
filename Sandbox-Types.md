@@ -25,7 +25,7 @@ If you change a contact's email address in a sandbox, it will not push to Produc
 Addiding, Deleting, Editing records in sandbox, does not change records in other environments. Because it's not good practice to change any live data.
 
 ## What is Sandbox?<br>
-A sandbox in Salesforce is a copy of your production environment that you can use for various purposes such as development, testing, and training without affecting the actual production data and applications. Sandboxes are isolated from your production environment, ensuring that any changes you make do not impact your live environment.
+A sandbox is a replica of a production environment used for testing and development purposes. Sandboxes are isolated from your production environment, ensuring that any changes you make do not impact your live environment.
 
 ## Salesforce provides several types of sandboxes, each serving different needs:<br>
 
