@@ -38,7 +38,7 @@ To access sharing rules for any object:-
 Which objects cannot have sharing rules?<br>
 Objects controlled by parent
 
-We can share records with Public Groups, Roles, Roles and Subordinates
+We can share records with Public Groups, Roles, Roles and Subordinates, Portal Roles, Portal Roles and Subordinates
 
-![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/22a117c7-4db4-4a59-a20b-540be037347b)
+![image](https://github.com/user-attachments/assets/23276e8a-1dbf-4c74-9f0a-0d00093ff7dc)
  
