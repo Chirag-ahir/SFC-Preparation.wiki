@@ -24,8 +24,7 @@ To access sharing rules for any object:-
 
 - STEP4: Fill out required details as per your requirements
 
-![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/79fe8966-8f65-4cc5-a615-16e2e055793c)
-
+![image](https://github.com/user-attachments/assets/3577d1d2-ac7c-4bae-a5cd-9c580101c8ad)
 
 <b><u>Consideration and Best practice for sharing rules</u></b>
 
