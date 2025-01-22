@@ -1,3 +1,5 @@
+A user record in Salesforce is a record in the User object that stores information about a user, including their login information, email, roles, and location.
+
 Things you can control using user record page:<br>
 - Alias (Required)<br>
 - Email (Required)<br>
