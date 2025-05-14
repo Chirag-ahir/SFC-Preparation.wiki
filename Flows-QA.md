@@ -1,3 +1,6 @@
+What is Flow interview?<br>
+A flow interview is an instance of a flow execution, representing a complete run of that flow.
+
 What is Pause Element in Flow?<br>
 The pause element allows you to temporarily hold the flow's execution and resume it later, either after a specified time or when a specific event occurs.
 
@@ -5,4 +8,20 @@ How can you handle errors in a flow?<br>
 You can handle errors in flows using fault paths. When an error occurs in a flow element, the flow can be directed to a fault path, where you can define how the error should be handled. Also, you can use debug logs to get to know about errors. 
 
 What is the transform element?<br>
-The transform element in Flow is used to map and convert source data to target data. 
+The transform element in Flow is used to map and convert source data to target data. It can be utilized in screen flow, auto-launched flows, and record-triggered flow. 
+
+What do you mean by rollback mode in flow?<br>
+Rollback mode ruins the flow without permanently changing the data in your Salesforce records. Any changes made in the flow during the interview will be rolled back once the flow interview finishes. Record-triggered flow always runs in rollback mode.
+
+What frequencies can we set in Schedule Triggered Flow?<br>
+Scheduled triggered flow can be triggered at the frequency of once, daily, and weekly. 
+
+What is Flow Trigger Explorer?<br>
+The Flow Trigger Explorer showcases all Flows associated with a particular object and intiates when a record is added, modified or deleted. 
+
+
+
+
+
+
+
