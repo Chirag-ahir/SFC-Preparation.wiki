@@ -22,7 +22,8 @@ Scheduled triggered flow can be triggered at the frequency of once, daily, and w
 What is Flow Trigger Explorer?<br>
 The Flow Trigger Explorer showcases all Flows associated with a particular object and intiates when a record is added, modified or deleted. 
 
-
+What are action elements in Flows?<br>
+Action elements carry out specific tasks like sending an email, updating a record, or invoking Apex code.
 
 
 
