@@ -10,6 +10,9 @@ You can handle errors in flows using fault paths. When an error occurs in a flow
 What is the transform element?<br>
 The transform element in Flow is used to map and convert source data to target data. It can be utilized in screen flow, auto-launched flows, and record-triggered flow. 
 
+What is a fault connector in flows?<br>
+A fault connector is used to handle errors and exceptions that occur during the flow’s execution.
+
 What do you mean by rollback mode in flow?<br>
 Rollback mode ruins the flow without permanently changing the data in your Salesforce records. Any changes made in the flow during the interview will be rolled back once the flow interview finishes. Record-triggered flow always runs in rollback mode.
 
