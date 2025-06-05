@@ -9,7 +9,11 @@ Step 2: Create a new service channel.
 
 ![image](https://github.com/user-attachments/assets/5948b923-0a0d-4a99-9927-f906b254f4e1)
 
-Step 3: Create routing configurations.
+Step 3: Create routing configurations.<br>
+There are three types of routing available<br>
+* Queue based routing
+* Skill based routing
+* External routing
 
 ![image](https://github.com/user-attachments/assets/89d2a67f-ca5f-4515-9fdb-4b2855aae8a9)
 
