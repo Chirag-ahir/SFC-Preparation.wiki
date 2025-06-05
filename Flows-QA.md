@@ -25,7 +25,7 @@ The Flow Trigger Explorer showcases all Flows associated with a particular objec
 What are action elements in Flows?<br>
 Action elements carry out specific tasks like sending an email, updating a record, or invoking Apex code.
 
-
-
+What do you mean by bulkify a flow?<br>
+To bulkify a Flow means to design and optimize it to efficiently handle and process multiple records at once without hitting Salesforce's governor limits
 
 
