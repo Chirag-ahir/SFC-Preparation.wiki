@@ -11,3 +11,12 @@ Einstein Co-pilot is a Salesforce generative AI assistant that integrates across
 
 What is Data Cloud?<br>
 Data Cloud is a Salesforce real-time data platform that brings together customer data from various sources to create a unified customer profile.
+
+What is scope in the Agentforce topic?<br>
+Scope tells an agent what it's able to do within your topic. 
+
+What are the instructions in the Agentforce topic?<br>
+Instructions help an agent make decisions about how to use the actions in a topic for different use cases. 
+
+What are actions in Agentforce?<br>
+Actions are how an agent gets things done. Actions can be Apex Class, Flow, or Prompt Template. 
