@@ -39,7 +39,10 @@ Step 8: Add the Omni-Channel box to the user interface (UI). Go to lightning app
 
 ![image](https://github.com/user-attachments/assets/f16ec295-3ce4-4449-9531-5da2cf7b6be5)
 
+If you don't want to do manual work, you can configure omnichannel using Service Setup also. 
 
+![image](https://github.com/user-attachments/assets/833f843b-1e50-4fc7-b814-0f38677fac0a)
+ 
 
 ## Grant access of omni supervisor tab to system admin and supervisors only
 
