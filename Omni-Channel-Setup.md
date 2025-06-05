@@ -47,5 +47,7 @@ Go to service agent profile and make the tab visibility as default off of Omni S
 
 ![image](https://github.com/user-attachments/assets/759932f5-da02-4800-b12d-285a184b83dd)
 
+What is agent capacity?<br>
+Agent Capacity in Omni-Channel refers to the amount of "work" a customer service agent can handle at any given time.
 
 https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/service_presence_administrators.pdf
