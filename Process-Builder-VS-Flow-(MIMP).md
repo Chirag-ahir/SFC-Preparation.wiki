@@ -6,7 +6,7 @@
 - Debugging: Limited debugging tools available; often requires checking logs for detailed error information.
 - Maintenance: Easier to maintain for straightforward processes, but becomes complex for advanced logic.
 - Performance: Generally faster for simpler automation tasks but can become less efficient with multiple complex conditions and actions.
-- Deprecation: Salesforce has announced plans to retire Process Builder in the future, encouraging users to migrate to Flow.
+- Deprecation: Salesforce has announced plans to retire Process Builder in the future, encouraging users to migrate to Flow. By december 31st, 2025 process builder and workflow rules will be removed completely. 
 
 ## Flow:
 - User Interface: Offers a more flexible and detailed interface, including screen flows, autolaunched flows, and scheduled flows.
