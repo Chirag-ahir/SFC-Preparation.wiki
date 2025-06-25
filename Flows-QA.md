@@ -28,4 +28,6 @@ Action elements carry out specific tasks like sending an email, updating a recor
 What do you mean by bulkify a flow?<br>
 To bulkify a Flow means to design and optimize it to efficiently handle and process multiple records at once without hitting Salesforce's governor limits
 
-
+What is the difference between Fast Field Update and Actions & Related Records?<br>
+- Fast Field Updates: Update fields on the record that trigger the flow to run. In this case, the flow runs before the record is saved to the database.<br>
+- Actions & Related Records: Update any record and perform actions like sending an email. In this case, flow runs after the record is saved to the database.
