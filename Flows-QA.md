@@ -31,4 +31,7 @@ To bulkify a Flow means to design and optimize it to efficiently handle and proc
 
 What is the difference between Fast Field Update and Actions & Related Records?<br>
 - Fast Field Updates: Update fields on the record that trigger the flow to run. In this case, the flow runs before the record is saved to the database.<br>
-- Actions & Related Records: Update any record and perform actions like sending an email. In this case, flow runs after the record is saved to the database.
+- Actions & Related Records: Update any record and perform actions like sending an email. In this case, the flow runs after the record is saved to the database.
+
+From where can you enable the Pause button on the flow?<br>
+You can find option to Enable the pause button on the flow from --> Process Automation --> Let users pause flows
