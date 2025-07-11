@@ -27,3 +27,6 @@ Copado Compliance Hub, that allows you to scan all the metadata changes made in 
 
 What is a pull request?<br>
 A pull request is an approval process before merging two branches so that the changes are introduced in a controlled way. 
+
+What is Version Control System?<br>
+Version Control System is a tool that tracks changes to files over time, allowing developers to revert to previous versions, collaborate effectively, and manage different versions of code or other project files.
