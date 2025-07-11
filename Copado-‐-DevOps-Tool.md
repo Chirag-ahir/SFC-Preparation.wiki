@@ -45,3 +45,9 @@ A user story is the smallest unit of work in an Agile framework.
 
 What is Commit?<br>
 A commit is a process used in Copado to link changes to a user story and record these changes in a Git repository.
+
+What is Promote?<br>
+Promote is a process to move or deploy user stories or changes from one environment to another following a designated pipeline.
+
+What is Promotion?<br>
+A Promotion is the process of moving your development through a pipeline in Copado from one org to another following a specific logic. Promotions can go from left to right (forward) in your pipeline. 
