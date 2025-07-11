@@ -15,3 +15,6 @@ Static Code Analysis is a type of quality check that allows you to analyze your 
 
 What is Value Stream Maps?
 Value stream maps enables you to visualize your entire team as a flow and easily identify bottlenecks in your DevOps process.
+
+What is Copado Compliance Hub?<br>
+Copado Compliance Hub, that allows you to scan all the metadata changes made in your environments in order to spot and identify security breaches.
