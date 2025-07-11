@@ -51,3 +51,6 @@ Promote is a process to move or deploy user stories or changes from one environm
 
 What is Promotion?<br>
 A Promotion is the process of moving your development through a pipeline in Copado from one org to another following a specific logic. Promotions can go from left to right (forward) in your pipeline. 
+
+What is the Promotion Branch?<br>
+A promotion branch is a copy of the destination environment branch where all the related user stories feature branches are merged prior to the deployment to Salesforce. 
