@@ -1,3 +1,11 @@
 What is Copado?<br>
 Copado is an end-to-end, low-code DevOps platform to manage the Software delivery lifecycle for Salesforce and other SaaS Applications. It provides you with a complete system to plan, track, and carry out your DevOps activities.
 
+What is Metadata pipelines?<br>
+Metadata Pipelines are a feature in Copado that allows you to define a unidirectional flow for migrating changes in Salesforce metadata from one environment to another. Each environment in the pipeline represents a stage in the deployment process.
+
+What is source format pipelines?<br>
+Source Format Pipelines is a feature in Copado that allows you to transition from Copado CI/CD for Salesforce to a new modular architecture. With Source Format Pipelines, you can perform tasks such as committing changes, promoting them, and deploying them in a more efficient and user-friendly manner. 
+
+What is Copado Pipeline?<br>
+A pipeline is a simple, graphical representation of the path that changes will follow through the release process.
