@@ -30,3 +30,6 @@ A pull request is an approval process before merging two branches so that the ch
 
 What is Version Control System?<br>
 Version Control System is a tool that tracks changes to files over time, allowing developers to revert to previous versions, collaborate effectively, and manage different versions of code or other project files.
+
+What is a Git repository?<br>
+The repository is the container where the branches, files and commits are stored.  
