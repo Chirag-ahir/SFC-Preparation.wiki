@@ -1,8 +1,14 @@
 What is Copado?<br>
 Copado is an end-to-end, low-code DevOps platform to manage the Software delivery lifecycle for Salesforce and other SaaS Applications. It provides you with a complete system to plan, track, and carry out your DevOps activities.
 
+What is SFDX?<br>
+SFDX is the set of tools and features provided by Salesforce to improve the development experience of their platform.
+
+What is DevOps?<br>
+DevOps is a combination of practices that automate and enable greater effectiveness in building and running software. It combines the technical practices of Continuous Delivery with the business practices of lean management and lean product development.
+
 What is Metadata pipelines?<br>
-Metadata Pipelines are a feature in Copado that allows you to define a unidirectional flow for migrating changes in Salesforce metadata from one environment to another. Each environment in the pipeline represents a stage in the deployment process.
+Metadata Pipelines are a feature in Copado that allows you to define a unidirectional flow for migrating changes in Salesforce metadata from one environment to another. The primary purpose for metadata pipeline is to create a structured path for metadata changes through different environments. Each environment in the pipeline represents a stage in the deployment process.
 
 What is source format pipelines?<br>
 Source Format Pipelines is a feature in Copado that allows you to transition from Copado CI/CD for Salesforce to a new modular architecture. With Source Format Pipelines, you can perform tasks such as committing changes, promoting them, and deploying them in a more efficient and user-friendly manner. 
