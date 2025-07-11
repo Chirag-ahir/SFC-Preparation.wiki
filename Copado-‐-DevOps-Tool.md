@@ -9,3 +9,6 @@ Source Format Pipelines is a feature in Copado that allows you to transition fro
 
 What is Copado Pipeline?<br>
 A pipeline is a simple, graphical representation of the path that changes will follow through the release process.
+
+What is Static Code Analysis?<br>
+Static Code Analysis is a type of quality check that allows you to analyze your code to find inefficiencies and detect common errors in the code. 
