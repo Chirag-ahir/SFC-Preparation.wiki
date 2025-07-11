@@ -37,3 +37,5 @@ The repository is the container where the branches, files and commits are stored
 - Feature Branch: It is generated from the release branch. This is the branch where developers apply the modifications related to the features. Once a developer is done with the changes, the feature branches are merged into the release branch.
 
 - Release Branch: It is branched off from master and groups the features branches' changes you have been working on. After all the developers have integrated their contributions in the release branch, the release branch is merged and deployed into the master branch. 
+
+<img width="2044" height="937" alt="image" src="https://github.com/user-attachments/assets/3ea72e6e-0687-47d7-9b63-3b11410ac12d" />
