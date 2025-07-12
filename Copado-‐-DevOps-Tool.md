@@ -70,3 +70,8 @@ A Back Promotion is a process that allows you to promote user stories from highe
 1. The Pipeline page <br>
 2. A Promotion record.
 
+What is the difference between “Back Promote” and “Back Promote & Deploy” in Copado?<br>
+Back Promote creates a promotion record, while Back Promote & Deploy automatically deploys the user stories.
+
+Dave and the team have promoted their changes from Dev1 to INT environment. The team now wants to back promote their changes to the Dev2 environment. From the pipeline manager, the team select **Back Promote** button. Now, what is the next step for them?<br>
+They will now have to manually launch the Deployment from the promotion record using the Merge & Deploy changes button.
