@@ -54,3 +54,6 @@ A Promotion is the process of moving your development through a pipeline in Copa
 
 What is the Promotion Branch?<br>
 A promotion branch is a copy of the destination environment branch where all the related user stories feature branches are merged prior to the deployment to Salesforce. 
+
+What is Release?<br>
+A release is a feature that allows you to group user stories to promote them together as well as to keep track of the version of changes that your application experiences after every deployment.
