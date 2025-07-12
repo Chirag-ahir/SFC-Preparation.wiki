@@ -57,3 +57,9 @@ A promotion branch is a copy of the destination environment branch where all the
 
 What is Release?<br>
 A release is a feature that allows you to group user stories to promote them together as well as to keep track of the version of changes that your application experiences after every deployment.
+
+What is Source Environment?<br>
+A Salesforce organization or instance of an application that carries all your changes to be promoted to the next environment. 
+
+What is Destination Environment?<br>
+Destination Environment is a Salesforce organization or instance of an application that keeps and reflects your final changes.
