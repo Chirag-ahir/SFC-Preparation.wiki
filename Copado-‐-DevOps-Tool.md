@@ -75,3 +75,6 @@ Back Promote creates a promotion record, while Back Promote & Deploy automatical
 
 Dave and the team have promoted their changes from Dev1 to INT environment. The team now wants to back promote their changes to the Dev2 environment. From the pipeline manager, the team select **Back Promote** button. Now, what is the next step for them?<br>
 They will now have to manually launch the Deployment from the promotion record using the Merge & Deploy changes button.
+
+What is Copado CLI?<br>
+The Copado CLI is a Salesforce CLI plugin that provides users a one-stop shop from where they can execute Copado-related tasks and leverage Git and Salesforce commands. 
