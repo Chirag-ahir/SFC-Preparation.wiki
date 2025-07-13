@@ -88,3 +88,7 @@ They will now have to manually launch the Deployment from the promotion record u
 
 What is Copado CLI?<br>
 The Copado CLI is a Salesforce CLI plugin that provides users a one-stop shop from where they can execute Copado-related tasks and leverage Git and Salesforce commands. 
+
+What is the difference between "Ready to Promote" and "Promote & Deploy"?<br>
+- "Ready to Promote" indicates a user story is prepared for a promotion, indicating it's ready to be moved to the next environment in the pipeline, Selecting this checkbox makes your user story available in Pipeline Manager.
+- "Promote and Deploy", on the other hand, is a feature that combines the creation of a promotion and the subsequent deployment of that promotion to the target environment. 
