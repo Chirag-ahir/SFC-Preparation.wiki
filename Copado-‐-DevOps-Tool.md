@@ -51,7 +51,7 @@ The repository is the container where the branches, files and commits are stored
 <img width="1138" height="518" alt="image" src="https://github.com/user-attachments/assets/b65c0ff1-b5c7-48bf-a11f-a19ba9d68206" />
 
 What is User Story?<br>
-A user story is the smallest unit of work in an Agile framework. 
+A user story is the smallest unit of work in an Agile framework. User Stories establish a direct relationship between a change and its functional equirement.
 
 What is Commit?<br>
 A commit is a process used in Copado to link changes to a user story and record these changes in a Git repository.
