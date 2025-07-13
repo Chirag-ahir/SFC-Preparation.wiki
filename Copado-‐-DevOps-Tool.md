@@ -3,8 +3,8 @@ What are current challenges of change sets?
 - Merge Conflicts
 - Manual Overhead
 - Lack Of Version Control
-- Sandbox Syncs
-- No AUtomated Deployment
+- Sandbox Synchronization
+- No Automated Deployment
 - No Auditing/Reporting
 
 
