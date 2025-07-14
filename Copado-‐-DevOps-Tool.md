@@ -101,3 +101,5 @@ List down the steps of the deployment process using Copado?<br>
 - After the user story record is add with the required components, Copado will perform the GIT operation automatically creating a feature branch in the GIT repository for each user story. where only the components committed to the user story will be included.
 - Create a promotion and pick the user stories to deploy. Copado will execute the XML package and merge the changes with the destination branch in GIT.
 
+What is an org credential?<br>
+A connection between a specific user and one Salesforce environment.
