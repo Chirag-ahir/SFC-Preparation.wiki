@@ -94,3 +94,10 @@ The Copado CLI is a Salesforce CLI plugin that provides users a one-stop shop fr
 What is the difference between "Ready to Promote" and "Promote & Deploy"?<br>
 - "Ready to Promote" indicates a user story is prepared for a promotion, indicating it's ready to be moved to the next environment in the pipeline, Selecting this checkbox makes your user story available in Pipeline Manager.
 - "Promote and Deploy", on the other hand, is a feature that combines the creation of a promotion and the subsequent deployment of that promotion to the target environment. 
+
+
+List down the steps of the deployment process using Copado?<br>
+- Saved changes in the Dev Org must be included as metadata in a user story record.
+- After the user story record is add with the required components, Copado will perform the GIT operation automatically creating a feature branch in the GIT repository for each user story. where only the components committed to the user story will be included.
+- Create a promotion and pick the user stories to deploy. Copado will execute the XML package and merge the changes with the destination branch in GIT.
+
