@@ -109,3 +109,6 @@ A connection between a specific user and one Salesforce environment.
 
 What is Project?<br>
 A project is a container of your user stories.
+
+Which functionality does copado offer to allow users to save custom conflict resolution strategies for conflicts similar to those solved manually in the past?<br>
+Copado Intelligent Deployment
