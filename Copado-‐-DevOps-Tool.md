@@ -76,6 +76,9 @@ A Salesforce organization or instance of an application that carries all your ch
 What is Destination Environment?<br>
 Destination Environment is a Salesforce organization or instance of an application that keeps and reflects your final changes.
 
+What is Destination Branch?<br>
+A destination branch is a copy of the content included in the destination environment.
+
 What is Back Promotion?<br>
 A Back Promotion is a process that allows you to promote user stories from higher environments back to lower environments. There are two ways to create a back promotion. You can create back promotion from:<br>
 
