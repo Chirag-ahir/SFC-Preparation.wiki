@@ -103,3 +103,6 @@ List down the steps of the deployment process using Copado?<br>
 
 What is an org credential?<br>
 A connection between a specific user and one Salesforce environment.
+
+What is Project?<br>
+A project is a container of your user stories.
