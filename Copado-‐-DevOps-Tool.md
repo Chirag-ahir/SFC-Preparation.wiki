@@ -112,3 +112,10 @@ A project is a container of your user stories.
 
 Which functionality does copado offer to allow users to save custom conflict resolution strategies for conflicts similar to those solved manually in the past?<br>
 Copado Intelligent Deployment
+
+What are the different statuses of promotion's execution?<br>
+- Completed.
+- Completed with Errors.
+- Merge Conflict.
+- Validated.
+- Validation Failed.
