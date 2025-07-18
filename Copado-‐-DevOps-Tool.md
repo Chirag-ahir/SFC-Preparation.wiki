@@ -131,6 +131,6 @@ What are the different "Type" of deployment steps?<br>
 - Custom Settings Deployment Task
 - Function
 
-What are two conflict resolution types COpado provides?
+What are two conflict resolution types COpado provides?<br>
 - Automatic - Auto Resolve
 - Automatic - Semantic Merge
