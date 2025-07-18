@@ -119,3 +119,6 @@ What are the different statuses of promotion's execution?<br>
 - Merge Conflict.
 - Validated.
 - Validation Failed.
+
+What is Deployment tasks?<br>
+Deployment tasks in Source Format Pipelines are a way to automate and manage specific actions or processes that need to be performed during a deployment. 
