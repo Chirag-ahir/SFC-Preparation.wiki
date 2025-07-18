@@ -130,3 +130,7 @@ What are the different "Type" of deployment steps?<br>
 - Data Template - Salesforce
 - Custom Settings Deployment Task
 - Function
+
+What are two conflict resolution types COpado provides?
+- Automatic - Auto Resolve
+- Automatic - Semantic Merge
