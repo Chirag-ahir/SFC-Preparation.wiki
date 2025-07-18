@@ -55,4 +55,5 @@ A renewal is a continuation of an existing contract, while an amendment involves
 What is Quote?<br>
 A quote is a proposed agreement with a customer, outlining the products, pricing, and terms for a potential sale.
 
-
+What is Order?<br>
+An order is a formal agreement resulting from the customer's acceptance of a quote, signifying their commitment to purchase
