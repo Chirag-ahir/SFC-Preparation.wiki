@@ -121,4 +121,12 @@ What are the different statuses of promotion's execution?<br>
 - Validation Failed.
 
 What is Deployment tasks?<br>
-Deployment tasks in Source Format Pipelines are a way to automate and manage specific actions or processes that need to be performed during a deployment. 
+Deployment tasks in Source Format Pipelines are a way to automate and manage specific actions or processes that need to be performed during a deployment.
+
+What are the different "Type" of deployment steps?<br>
+- Manual Task
+- Apex Task
+- Salesforce Flow
+- Data Template - Salesforce
+- Custom Settings Deployment Task
+- Function
