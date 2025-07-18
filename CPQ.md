@@ -38,3 +38,21 @@ predetermined conditions
 - Filter Rules - Prefilters the products available to add to a bundle
 
 - Alert Rules - Guides and informs through messages during configuration or pricing
+
+
+What is Salesforce CPQ?<br>
+Salesforce CPQ is a sales tool that automates and streamlines the process of configuring products, applying pricing rules, and generating quotes. It helps businesses create accurate quotes efficiently and manage complex sales scenarios. 
+
+What is a product bundle?<br>
+A product bundle is a collection of products that are sold together as a single unit, often at a discounted price. 
+
+What is Quote Template?<br>
+Quote templates define the layout and content of your quote documents, including branding, product details, and terms and conditions. 
+
+What is the difference between an amendment and a renewal?<br>
+A renewal is a continuation of an existing contract, while an amendment involves changes to the original contract during its term. 
+
+What is Quote?<br>
+A quote is a proposed agreement with a customer, outlining the products, pricing, and terms for a potential sale.
+
+
