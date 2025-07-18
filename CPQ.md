@@ -56,4 +56,7 @@ What is Quote?<br>
 A quote is a proposed agreement with a customer, outlining the products, pricing, and terms for a potential sale.
 
 What is Order?<br>
-An order is a formal agreement resulting from the customer's acceptance of a quote, signifying their commitment to purchase
+An order is a formal agreement resulting from the customer's acceptance of a quote, signifying their commitment to purchase.
+
+What is Price Rule?<br>
+Price rules are a powerful tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
