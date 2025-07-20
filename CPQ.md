@@ -60,3 +60,11 @@ An order is a formal agreement resulting from the customer's acceptance of a quo
 
 What is Price Rule?<br>
 Price rules are a powerful tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
+
+What are different types of products in CPQ?<br>
+- Stand alone products - Single products like pendrives and mice 
+- Subscription products - Service Based products like Amazon
+- Product Bundle - Group of products together 
+
+What are option constraints?<br>
+option constraints are rules that manage the combinations of product options within a bundle, ensuring valid configurations and preventing invalid selections.
