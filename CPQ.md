@@ -27,8 +27,7 @@ List Price serves as the base reference price defined in the Pricebook, while th
 
 ## Product rules in CPQ:
 
-Product Rules in Salesforce CPQ ensures that the correct Product is displayed to the user. There are four
-kinds of Product Rules:
+Product Rules defines the condition under which products can be included in a quote. It is used to validate product configurations, ensure compatibility between products, and prevent sales reps from creating quotes that are not possible. There are four kinds of product rules:
 
 - Validation Rules - Confirms that a quote's product combinations or quote line field values match
 predetermined conditions
@@ -68,3 +67,6 @@ What are different types of products in CPQ?<br>
 
 What are option constraints?<br>
 option constraints are rules that manage the combinations of product options within a bundle, ensuring valid configurations and preventing invalid selections.
+
+What are the features of Salesforce CPQ?<br>
+
