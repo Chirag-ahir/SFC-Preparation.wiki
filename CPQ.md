@@ -38,6 +38,8 @@ predetermined conditions
 
 - Alert Rules - Guides and informs through messages during configuration or pricing
 
+What is Price Rule?<br>
+Price rules are a powerful tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
 
 What is Salesforce CPQ?<br>
 Salesforce CPQ is a sales tool that automates and streamlines the process of configuring products, applying pricing rules, and generating quotes. It helps businesses create accurate quotes efficiently and manage complex sales scenarios. 
@@ -56,9 +58,6 @@ A quote is a proposed agreement with a customer, outlining the products, pricing
 
 What is Order?<br>
 An order is a formal agreement resulting from the customer's acceptance of a quote, signifying their commitment to purchase.
-
-What is Price Rule?<br>
-Price rules are a powerful tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
 
 What are different types of products in CPQ?<br>
 - Stand alone products - Single products like pendrives and mice 
