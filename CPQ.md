@@ -70,5 +70,5 @@ What are different types of products in CPQ?<br>
 What are option constraints?<br>
 option constraints are rules that manage the combinations of product options within a bundle, ensuring valid configurations and preventing invalid selections.
 
-What are the features of Salesforce CPQ?<br>
-
+What are pricing methods in Salesforce CPQ?<br>
+Pricing methods enable businesses to excel with diverse pricing methods like List, Cost, Block, and Percent of Total pricing.
