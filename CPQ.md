@@ -41,11 +41,14 @@ predetermined conditions
 What is Price Rule?<br>
 Price rules are a tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
 
+What is Salesforce CPQ?<br>
+Salesforce CPQ is a sales tool that automates and streamlines the process of configuring products, applying pricing rules, and generating quotes. It helps businesses create accurate quotes efficiently and manage complex sales scenarios. 
+
 What are Discount Schedules?<br>
 Discount Schedules automate volume-based discounts on quote lines, offering discounts based on quantity or term (e.g., number of months, number of products purchased)
 
-What is Salesforce CPQ?<br>
-Salesforce CPQ is a sales tool that automates and streamlines the process of configuring products, applying pricing rules, and generating quotes. It helps businesses create accurate quotes efficiently and manage complex sales scenarios. 
+What are pricing methods in Salesforce CPQ?<br>
+Pricing methods enable businesses to excel with diverse pricing methods like List, Cost, Block, and Percent of Total pricing.
 
 What is a product bundle?<br>
 A product bundle is a collection of products that are sold together as a single unit, often at a discounted price. 
@@ -69,6 +72,3 @@ What are different types of products in CPQ?<br>
 
 What are option constraints?<br>
 option constraints are rules that manage the combinations of product options within a bundle, ensuring valid configurations and preventing invalid selections.
-
-What are pricing methods in Salesforce CPQ?<br>
-Pricing methods enable businesses to excel with diverse pricing methods like List, Cost, Block, and Percent of Total pricing.
