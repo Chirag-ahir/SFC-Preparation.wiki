@@ -72,3 +72,6 @@ What are different types of products in CPQ?<br>
 
 What are option constraints?<br>
 option constraints are rules that manage the combinations of product options within a bundle, ensuring valid configurations and preventing invalid selections.
+
+What is Split Order?<br>
+Split Order feature allows businesses to divide a single quote into multiple orders. It is particularly useful when fulfilling a large order that exceeds shipping limitations or involves multiple billing or delivery addresses. 
