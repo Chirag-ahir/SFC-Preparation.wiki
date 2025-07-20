@@ -39,7 +39,10 @@ predetermined conditions
 - Alert Rules - Guides and informs through messages during configuration or pricing
 
 What is Price Rule?<br>
-Price rules are a powerful tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
+Price rules are a tool for dynamically calculating product prices based on specific conditions. They automate price adjustments and update quote or quote line fields.
+
+What are Discount Schedules?<br>
+Discount Schedules automate volume-based discounts on quote lines, offering discounts based on quantity or term (e.g., number of months, number of products purchased)
 
 What is Salesforce CPQ?<br>
 Salesforce CPQ is a sales tool that automates and streamlines the process of configuring products, applying pricing rules, and generating quotes. It helps businesses create accurate quotes efficiently and manage complex sales scenarios. 
