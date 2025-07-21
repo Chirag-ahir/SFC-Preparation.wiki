@@ -134,3 +134,6 @@ What are the different "Type" of deployment steps?<br>
 What are two conflict resolution types COpado provides?<br>
 - Automatic - Auto Resolve
 - Automatic - Semantic Merge
+
+What is order grouping?<br>
+It organizes your Quote lines into different groups based on specific criteria such as product categories, order types, or customer segments. 
