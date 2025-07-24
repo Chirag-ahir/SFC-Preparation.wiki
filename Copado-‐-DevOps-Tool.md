@@ -128,7 +128,7 @@ What are the different "Type" of deployment steps?<br>
 - Apex Task
 - Salesforce Flow
 - Data Template - Salesforce
-- Custom Settings Deployment Task
+- CuNostom Settings Deployment Task
 - Function
 
 What are two conflict resolution types COpado provides?<br>
@@ -140,3 +140,9 @@ It organizes your Quote lines into different groups based on specific criteria s
 
 What is connection behaviour?<br>
 A connection behavior is a template used to define the promotion, back-promotion behaviors, and automations and quality gates that will be applied throughout your DevOps process.
+
+What are available Apex test levels in Salesforce?<br>
+- NoTestRun
+- RunSpecifiedTests
+- RunLocalTests
+- RunAllTestsInOrg
