@@ -146,3 +146,6 @@ What are available Apex test levels in Salesforce?<br>
 - RunSpecifiedTests
 - RunLocalTests
 - RunAllTestsInOrg
+
+What is metadata item in copado?<br>
+A metadata item is a representation of a Salesforce metadata type. A metadata group is simply a collection of metadata items. 
