@@ -34,4 +34,11 @@ What is the difference between Fast Field Update and Actions & Related Records?<
 - Actions & Related Records: Update any record and perform actions like sending an email. In this case, the flow runs after the record is saved to the database.
 
 From where can you enable the Pause button on the flow?<br>
-You can find option to Enable the pause button on the flow from --> Process Automation --> Let users pause flows
+You can find option to Enable the pause button on the flow from --> Process Automation --> Let users pause flows.
+
+What are the best practices while working with flows?<br>
+- Make a documentation before designing flows in production
+- Use subflows for reusability of existing flows
+- Debug flows in Sandbox before making them live in production
+- Use fault connectors in your flows for better error troubleshooting
+- Do not use SOQL & DML statements inside the loop element
