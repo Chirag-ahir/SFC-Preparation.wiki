@@ -8,4 +8,7 @@ What is JSON?<br>
 JSON stands for JavaScript Object Notation, It is a lightweight format for exchanging data in a key-value data pair format. 
 
 What are Remote Site Settings?<br>
-Remote Site Settings in Salesforce are configurations that allow you to specify external URLs that your Salesforce instance can interact with
+Remote Site Settings in Salesforce are configurations that allow you to specify external URLs that your Salesforce instance can interact with.
+
+What are named credentials?<br>
+A named credential specifies the URL of a callout endpoint and its required authentication parameters in one definition.
