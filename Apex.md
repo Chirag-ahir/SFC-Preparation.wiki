@@ -1,5 +1,15 @@
 Apex is a strongly typed object-oriented programming language used to write the code that is executed on the Salesforce.com platform. It is a language developed by salesforce.com, allowing developers to execute flow and transaction control statements on Salesforce servers in conjunction with calls to the API.
 
+What are the different collection variables available in Apex?<br>
+- List
+- Set
+- Map
+
+What are different conditional statements available in Apex?<br>
+- If Else
+- Switch Statement
+- Ternary Operators
+
 Apex salesforce documentation: 
 https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers.htm
 
