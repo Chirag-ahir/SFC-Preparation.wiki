@@ -10,6 +10,9 @@ What are the different conditional statements available in Apex?<br>
 - Switch Statement
 - Ternary Operators
 
+What do you understand by Class?<br>
+A class is a user-defined datatype and acts as a blueprint for its instances. 
+
 What do you understand by Constructor?<br>
 A constructor is code that is invoked when an object is created from the class blueprint. 
 
