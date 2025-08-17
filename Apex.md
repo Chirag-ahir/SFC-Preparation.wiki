@@ -16,6 +16,9 @@ A class is a user-defined datatype and acts as a blueprint for its instances.
 What do you understand by Constructor?<br>
 A constructor is code that is invoked when an object is created from the class blueprint. 
 
+What do you understand by Method?<br>
+A method is a block of code or collection of statements that has a specific purpose and can be reused multiple times in a code. 
+
 Apex Salesforce documentation:
 https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers.htm
 
