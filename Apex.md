@@ -5,12 +5,15 @@ What are the different collection variables available in Apex?<br>
 - Set
 - Map
 
-What are different conditional statements available in Apex?<br>
+What are the different conditional statements available in Apex?<br>
 - If Else
 - Switch Statement
 - Ternary Operators
 
-Apex salesforce documentation: 
+What do you understand by Constructor?<br>
+A constructor is code that is invoked when an object is created from the class blueprint. 
+
+Apex Salesforce documentation:
 https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers.htm
 
 Apex Hours Playlist: https://www.youtube.com/watch?v=68X85SxAU1g&list=PLaGX-30v1lh1e8roeCUumUEel5ukdPubj&ab_channel=SalesforceApexHours
