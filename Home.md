@@ -7,6 +7,7 @@ Welcome to the SFC-Preparation wiki!
 - <a href="https://trailhead.salesforce.com/en/credentials/aiassociate">Salesforce AI Associate</a>
 - <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce AI Specialist ~ Agentforce Specialist</a>
 - <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Data-Cloud-Consultant-Exam-Guide">Salesforce Certified Data Cloud Consultant</a>
+- ADM202: <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-App-Builder-Exam-Guide">Salesforce Certified Platform App Builder</a>
 
 
 ERD (Enterprise Resource Diagram) Diagram Tool: https://online.visual-paradigm.com/
