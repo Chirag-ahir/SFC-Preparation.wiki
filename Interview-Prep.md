@@ -1,4 +1,4 @@
-BA: https://ahirchirag1459.atlassian.net/wiki/x/FAA1AQ
+BA: https://ahirchirag1459.atlassian.net/wiki/spaces/~712020cb46475eaa2c4824861a8c59741d4706/pages/20250644/Scenario+Based+QA
 
 Apex Hours QA: https://www.apexhours.com/salesforce-admin-interview-questions/
 
