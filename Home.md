@@ -1,6 +1,6 @@
 Welcome to the SFC-Preparation wiki!
-- CRT101: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201">Salesforce Admin Certification</a>
-- CRT211: <a href="https://trailhead.salesforce.com/en/credentials/advancedadministrator">Salesforce Advanced Admin Certification</a>
+- CRT101: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201">Salesforce Admin Certification ~ Salesforce Certified Platform Administrator</a>
+- CRT211: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin2---Plat-Admn-301">Salesforce Advanced Admin Certification ~ Salesforce Certified Platform Administrator II</a>
 - CRT250: <a href="https://trailhead.salesforce.com/fr/credentials/marketingcloudadministrator">Salesforce Marketing Cloud Administrator</a>
 - CRT261: <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-service-cloud-consultant-credential">Salesforce Service Cloud Consultant Certificate</a>
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
