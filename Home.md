@@ -4,8 +4,8 @@ Welcome to the SFC-Preparation wiki!
 - CRT250: <a href="https://trailhead.salesforce.com/fr/credentials/marketingcloudadministrator">Salesforce Marketing Cloud Administrator</a>
 - CRT261: <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-service-cloud-consultant-credential">Salesforce Service Cloud Consultant Certificate</a>
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
-- <a href="https://trailhead.salesforce.com/en/credentials/aiassociate">Salesforce AI Associate</a>
-- <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce AI Specialist ~ Agentforce Specialist</a>
+- <a href="https://trailhead.salesforce.com/en/credentials/aiassociate">Salesforce Certified AI Associate</a>
+- <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce Certified AI Specialist ~ Agentforce Specialist</a>
 - <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Data-Cloud-Consultant-Exam-Guide">Salesforce Certified Data Cloud Consultant</a>
 - ADM202: <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-App-Builder-Exam-Guide">Salesforce Certified Platform App Builder</a>
 
