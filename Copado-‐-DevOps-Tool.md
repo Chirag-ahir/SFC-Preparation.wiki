@@ -1,6 +1,6 @@
 Webinar: https://youtu.be/X4zCw40Lmg0?si=be7VQqZ-sy5T7xNL
 
-What is Copado?
+What is Copado?<br>
 Copado is a complete end-to-end DevOps solution for Salesforce that provides simple configurations and a point-and-click UI. It's build on top of Salesforce and available as a managed package.
 
 What are current challenges of change sets?
