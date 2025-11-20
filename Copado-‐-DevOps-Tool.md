@@ -152,3 +152,7 @@ What are available Apex test levels in Salesforce?<br>
 
 What is metadata item in copado?<br>
 A metadata item is a representation of a Salesforce metadata type. A metadata group is simply a collection of metadata items. 
+
+What is a pipeline manager?<br>
+Pipeline Manager is a dedicated user interface (a Salesforce Lightning page/tab) in Copado that provides a visual, centralized workspace for monitoring and managing your pipelines.
+
