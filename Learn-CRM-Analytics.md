@@ -1,0 +1,1 @@
+CRM Analytics Basics: https://trailhead.salesforce.com/content/learn/modules/wave_analytics_basics?trail_id=wave_analytics_explorer
