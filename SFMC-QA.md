@@ -1,2 +1,5 @@
 What is the Difference between Subscriber and Contact?<br>
-Subscriber is a person who opted in to receive marketing communication from company (email level identity) while contact is a broad, cross-channel profile representing any individual in your system.
+Subscriber is a person who opted in to receive marketing communication from you company (email level identity) while contact is a broad, cross-channel profile representing any individual in your system.
+
+What is Subscriber Key and Contact Key?<br>
+Subscriber Key is a unique key used to identify someone in email studio while contact key is used in Contact Builder and used to identify someone across different channels. 
