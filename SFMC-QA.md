@@ -20,3 +20,9 @@ Sender Profile is a reusable configuration that defines the "From" Name and "Fro
 
 What is Delivery Profile?<br>
 Delivery Profile is a reusable component of a Send Classification that defines technical delivery settings, specifically the IP address, footer content, and header settings for an email send.
+
+What is Soft Bounce?<br>
+Soft Bounce is a temporary email delivery failure caused by issues like a full mailbox, server downtime, or large message size.
+
+What is Hard Bounce?<br>
+Hard Bounce indicates a permanent email delivery failure, usually due to an invalid, non-existent, or blocked email address
