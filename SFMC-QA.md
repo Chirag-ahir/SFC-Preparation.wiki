@@ -19,4 +19,4 @@ What is Sender Profile?<br>
 Sender Profile is a reusable configuration that defines the "From" Name and "From" Email address for email sends.
 
 What is Delivery Profile?<br>
-Delivery Profile is a reusable component of a Send Classification that defines technical delivery settings, specifically the IP address, footer content, and header settings for an email send
+Delivery Profile is a reusable component of a Send Classification that defines technical delivery settings, specifically the IP address, footer content, and header settings for an email send.
