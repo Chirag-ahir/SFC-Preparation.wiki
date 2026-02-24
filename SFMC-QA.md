@@ -8,3 +8,6 @@ Subscriber Key is a unique key used to identify someone in email studio while co
 
 What is the difference between Is Testable and Is Sendable?<br>
 Is Testable allows a DE to be used within the Preview and Test function for QA, allowing users to preview emails without needing to send while Is Sendable Used for production sends within actual marketing campaigns.
+
+What is the difference between Commercial Email and Transactional Email?<br>
+Commercial email are type of emails sent by a company to its leads or customers for marketing and promotion purposes such as new offers, discounts while Transactional emails are triggered by user actions such as password resets, order confirmations and must be strictly functional.
