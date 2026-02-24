@@ -14,3 +14,9 @@ Commercial email are type of emails sent by a company to its leads or customers 
 
 What is Test Send Thresholds?<br>
 A Test Send Threshold is a safety control that gives you warning when a test email exceeds a specific number of recipients.
+
+What is Sender Profile?<br>
+Sender Profile is a reusable configuration that defines the "From" Name and "From" Email address for email sends.
+
+What is Delivery Profile?<br>
+Delivery Profile is a reusable component of a Send Classification that defines technical delivery settings, specifically the IP address, footer content, and header settings for an email send
