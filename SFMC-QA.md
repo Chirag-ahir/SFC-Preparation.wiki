@@ -11,3 +11,6 @@ Is Testable allows a DE to be used within the Preview and Test function for QA, 
 
 What is the difference between Commercial Email and Transactional Email?<br>
 Commercial email are type of emails sent by a company to its leads or customers for marketing and promotion purposes such as new offers, discounts while Transactional emails are triggered by user actions such as password resets, order confirmations and must be strictly functional.
+
+What is Test Send Thresholds?<br>
+A Test Send Threshold is a safety control that gives you warning when a test email exceeds a specific number of recipients.
