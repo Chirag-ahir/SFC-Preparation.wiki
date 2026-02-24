@@ -25,4 +25,11 @@ What is Soft Bounce?<br>
 Soft Bounce is a temporary email delivery failure caused by issues like a full mailbox, server downtime, or large message size.
 
 What is Hard Bounce?<br>
-Hard Bounce indicates a permanent email delivery failure, usually due to an invalid, non-existent, or blocked email address
+Hard Bounce indicates a permanent email delivery failure, usually due to an invalid, non-existent, or blocked email address.
+
+What is Technical Bounce?<br>
+Technical Bounce is a type of soft bounce caused by temporary, infrastructure-related issues rather than an invalid email address.
+
+What is Blocked Bounce?<br>
+Blocked Bounce occurs when an email server rejects a message due to security, reputation, or content filtering issues.
+
