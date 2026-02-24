@@ -33,3 +33,7 @@ Technical Bounce is a type of soft bounce caused by temporary, infrastructure-re
 What is Blocked Bounce?<br>
 Blocked Bounce occurs when an email server rejects a message due to security, reputation, or content filtering issues.
 
+What is List unsubscribe?<br>
+If recipient unsubscribe any specific category from list than it will consider as list unsubscribe, example unsubscribing from news letter.
+
+
