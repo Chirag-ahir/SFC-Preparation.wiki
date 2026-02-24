@@ -36,4 +36,7 @@ Blocked Bounce occurs when an email server rejects a message due to security, re
 What is List unsubscribe?<br>
 If recipient unsubscribe any specific category from list than it will consider as list unsubscribe, example unsubscribing from news letter.
 
+What is Master unsubscribe?<br>
+
+What is Global unsubscribe?<br>
 
