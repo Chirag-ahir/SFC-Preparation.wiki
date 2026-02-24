@@ -6,5 +6,5 @@ Subscriber is a person who opted in to receive marketing communication from you 
 What is Subscriber Key and Contact Key?<br>
 Subscriber Key is a unique key used to identify someone in email studio while contact key is used in Contact Builder and used to identify someone across different channels. 
 
-What is the difference between Is Testable and Is Sendable?
+What is the difference between Is Testable and Is Sendable?<br>
 Is Testable allows a DE to be used within the Preview and Test function for QA, allowing users to preview emails without needing to send while Is Sendable Used for production sends within actual marketing campaigns.
