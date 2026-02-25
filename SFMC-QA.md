@@ -46,7 +46,10 @@ What is All Subscriber List?<br>
 All Subscriber List the master list that acts as the database of record for all subscribers, storing their unique key, email address, and global subscription status.
 
 What is Profile Management?<br>
-Profile Management is the process of creating, organizing, and managing subscriber attributes such as name, birthdate and preferences to enable personalized, targeted communication
+Profile Management is the process of creating, organizing, and managing subscriber attributes such as name, birthdate and preferences to enable personalized, targeted communication.
+
+What is Preference Management?<br>
+Preference Management is a feature allowing subscribers to control the type, frequency, and channel (email, SMS, push) of communications they receive, often through a dedicated portal.
 
 What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
 
