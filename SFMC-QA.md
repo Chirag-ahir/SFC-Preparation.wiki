@@ -37,6 +37,8 @@ What is List unsubscribe?<br>
 If recipient unsubscribe any specific category from list than it will consider as list unsubscribe, example unsubscribing from news letter.
 
 What is Master unsubscribe?<br>
+Master unsubscribe is a comprehensive opt-out action that removes a subscriber from all marketing communications across your entire organization.
 
 What is Global unsubscribe?<br>
+Global unsubscribe is a platform-level opt-out where a user unsubscribes from all emails sent from any account within the entire Salesforce Marketing Cloud ecosystem.
 
