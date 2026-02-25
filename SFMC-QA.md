@@ -45,6 +45,9 @@ Global unsubscribe is a platform-level opt-out where a user unsubscribes from al
 What is All Subscriber List?<br>
 All Subscriber List the master list that acts as the database of record for all subscribers, storing their unique key, email address, and global subscription status.
 
+What is Profile Management?<br>
+Profile Management is the process of creating, organizing, and managing subscriber attributes such as name, birthdate and preferences to enable personalized, targeted communication
+
 What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
 
 When you create DE from Email studio: 
