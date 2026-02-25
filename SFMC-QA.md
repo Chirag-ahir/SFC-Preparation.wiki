@@ -42,3 +42,17 @@ Master unsubscribe is a comprehensive opt-out action that removes a subscriber f
 What is Global unsubscribe?<br>
 Global unsubscribe is a platform-level opt-out where a user unsubscribes from all emails sent from any account within the entire Salesforce Marketing Cloud ecosystem.
 
+What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
+
+When you create DE from Email studio: 
+- You can create three different types of DE (Standard, Filtered, Random)
+- Only way to add records is to import CSV file
+- You can search for a record in DE
+- You can add multiple fields at once
+- Primary Key and Nullable is available
+
+When you create DE from Contact builder: 
+- You don't have ability to create Filtered and Random DE
+- You can add Individual record and CSV Import
+- You can not search for a record in DE
+- You can edit existing record
