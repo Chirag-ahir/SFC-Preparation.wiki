@@ -42,6 +42,9 @@ Master unsubscribe is a comprehensive opt-out action that removes a subscriber f
 What is Global unsubscribe?<br>
 Global unsubscribe is a platform-level opt-out where a user unsubscribes from all emails sent from any account within the entire Salesforce Marketing Cloud ecosystem.
 
+What is All Subscriber List?<br>
+All Subscriber List the master list that acts as the database of record for all subscribers, storing their unique key, email address, and global subscription status.
+
 What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
 
 When you create DE from Email studio: 
