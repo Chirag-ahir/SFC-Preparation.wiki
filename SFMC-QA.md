@@ -105,6 +105,7 @@ When you create DE from Contact builder:
 6. You will not have ability to clone existing DE
 
 
-
+What is Send Throttling?<br>
+Send throttling is a feature that restricts the speed and volume of email or mobile pushes, spreading large sends over a defined daily timeframe.
 
 
