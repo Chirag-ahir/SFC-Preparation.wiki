@@ -65,3 +65,5 @@ When you create DE from Contact builder:
 - You can add Individual record and CSV Import
 - You can not search for a record in DE
 - You can edit existing record
+- Primary Key and Required is available
+
