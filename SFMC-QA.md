@@ -48,6 +48,9 @@ Global unsubscribe is a platform-level opt-out where a user unsubscribes from al
 What is All Subscriber List?<br>
 All Subscriber List the master list that acts as the database of record for all subscribers, storing their unique key, email address, and global subscription status.
 
+What is the difference between Exclusion list and Suppression list?<br>
+Exclusion lists are temporary, campaign-specific filters used to prevent specific subscribers from receiving a single, current email send while Suppression list are permanent "do not contact" lists applied globally to prevent subscribers from receiving any future emails, mostly used for compliance.
+
 What is Profile Management?<br>
 Profile Management is the process of creating, organizing, and managing subscriber attributes such as name, birthdate and preferences to enable personalized, targeted communication.
 
