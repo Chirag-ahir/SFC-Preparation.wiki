@@ -1,5 +1,11 @@
 SFMC Playlist: https://www.youtube.com/watch?v=GgjB1856y6M&list=PLb9ia6Q-jyuX8N_RmPpO1lgVODSyASUKk### ### 
 
+What is Role?<br>
+Role is a defined collection of permissions that determines what actions a user can perform and what data they can access within the platform.
+
+What is Business Units?<br>
+Business Units are distinct or separate workspaces within a single enterprise account that allows different departments, brands, or regions to manage their own data, content, and user access.
+
 What is IP Warming?<br>
 IP Warming is the process of gradually increasing email volume from a new dedicated IP address over 4-6 weeks to establish a positive sender reputation
 
