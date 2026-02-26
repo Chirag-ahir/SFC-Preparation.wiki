@@ -51,8 +51,14 @@ Profile Management is the process of creating, organizing, and managing subscrib
 What is Preference Management?<br>
 Preference Management is a feature allowing subscribers to control the type, frequency, and channel (email, SMS, push) of communications they receive using a dedicated portal.
 
+What is Standard DE?<br>
+Standard Data Extension is a user-defined, flexible table designed to store and manage custom sets of subscriber or relational data.
+
 What is Filtered DE?<br>
 A Filtered Data Extension is a no-code segmentation tool used to create a subset of data from a single source Data Extension based on specific criteria.
+
+What is Random DE?<br>
+A Random Data Extension is a feature to randomly split a source data extension into smaller, separate, and sendable data extensions.
 
 What are different types of Retention Policy?<br>
 - Individual Record
