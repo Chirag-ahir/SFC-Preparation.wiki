@@ -51,6 +51,9 @@ All Subscriber List the master list that acts as the database of record for all 
 What is the difference between Exclusion list and Suppression list?<br>
 Exclusion lists are temporary, campaign-specific filters used to prevent specific subscribers from receiving a single, current email send while Suppression list are permanent "do not contact" lists applied globally to prevent subscribers from receiving any future emails, mostly used for compliance.
 
+What is Auto Suppression?<br>
+Auto Suppression is an automated safety feature that prevents specific email addresses or domains from receiving messages, acting as a "do-not-contact" list applied automatically across sends.
+
 What is Profile Management?<br>
 Profile Management is the process of creating, organizing, and managing subscriber attributes such as name, birthdate and preferences to enable personalized, targeted communication.
 
