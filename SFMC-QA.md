@@ -82,6 +82,7 @@ When you create DE from Email studio:
 3. You can search for a record in DE
 4. You can add multiple fields at once
 5. Primary Key and Nullable is available
+6. You will have ability to clone existing DE
 
 When you create DE from Contact builder: 
 1. You don't have ability to create Filtered and Random DE
@@ -89,6 +90,8 @@ When you create DE from Contact builder:
 3. You can not search for a record in DE
 4. You can edit existing record
 5. Primary Key and Required is available
+6. You will not have ability to clone existing DE
+
 
 
 
