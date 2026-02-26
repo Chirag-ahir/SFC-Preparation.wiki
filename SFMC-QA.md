@@ -51,6 +51,17 @@ Profile Management is the process of creating, organizing, and managing subscrib
 What is Preference Management?<br>
 Preference Management is a feature allowing subscribers to control the type, frequency, and channel (email, SMS, push) of communications they receive using a dedicated portal.
 
+What are different types of Retention Policy?<br>
+- Individual Record
+- All records and data extensions
+- All records
+
+What are different categories of Data Extension?<br>
+- Normal DE - Data Extension created for dedicated Business Units
+- Shared DE - Data Extension that can be used among different Business Units
+- Synchronized DE - Data Extension which data comes from Salesforce
+
+
 What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
 
 When you create DE from Email studio: 
@@ -67,15 +78,6 @@ When you create DE from Contact builder:
 4. You can edit existing record
 5. Primary Key and Required is available
 
-What are different types of Retention Policy?<br>
-- Individual Record
-- All records and data extensions
-- All records
-
-What are different categories of Data Extension?<br>
-- Normal DE - Data Extension created for dedicated Business Units
-- Shared DE - Data Extension that can be used among different Business Units
-- Synchronized DE - Data Extension which data comes from Salesforce
 
 
 
