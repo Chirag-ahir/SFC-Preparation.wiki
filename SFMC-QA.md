@@ -67,3 +67,8 @@ When you create DE from Contact builder:
 - You can edit existing record
 - Primary Key and Required is available
 
+What are different types of Retention Policy?<br>
+- Individual Record
+- All records and data extensions
+- All records
+
