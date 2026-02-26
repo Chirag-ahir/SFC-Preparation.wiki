@@ -108,4 +108,8 @@ When you create DE from Contact builder:
 What is Send Throttling?<br>
 Send throttling is a feature that restricts the speed and volume of email or mobile pushes, spreading large sends over a defined daily timeframe.
 
+What is List Detective?<br>
+List Detective is a built-in, automated data hygiene tool that scans email addresses during import and before sending to identify and exclude invalid and inactive email addresses.
+
+
 
