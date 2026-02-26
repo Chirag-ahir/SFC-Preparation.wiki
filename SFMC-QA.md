@@ -51,6 +51,9 @@ Profile Management is the process of creating, organizing, and managing subscrib
 What is Preference Management?<br>
 Preference Management is a feature allowing subscribers to control the type, frequency, and channel (email, SMS, push) of communications they receive using a dedicated portal.
 
+What is Filtered DE?<br>
+A Filtered Data Extension is a no-code segmentation tool used to create a subset of data from a single source Data Extension based on specific criteria.
+
 What are different types of Retention Policy?<br>
 - Individual Record
 - All records and data extensions
