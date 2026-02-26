@@ -54,18 +54,18 @@ Preference Management is a feature allowing subscribers to control the type, fre
 What is the difference between creating DE from Email Studio and Creating DE from Contact Builder?<br>
 
 When you create DE from Email studio: 
-- You can create three different types of DE (Standard, Filtered, Random)
-- Only way to add records is to import CSV file
-- You can search for a record in DE
-- You can add multiple fields at once
-- Primary Key and Nullable is available
+1. You can create three different types of DE (Standard, Filtered, Random)
+2. Only way to add records is to import CSV file
+3. You can search for a record in DE
+4. You can add multiple fields at once
+5. Primary Key and Nullable is available
 
 When you create DE from Contact builder: 
-- You don't have ability to create Filtered and Random DE
-- You can add Individual record and CSV Import
-- You can not search for a record in DE
-- You can edit existing record
-- Primary Key and Required is available
+1. You don't have ability to create Filtered and Random DE
+2. You can add Individual record and CSV Import
+3. You can not search for a record in DE
+4. You can edit existing record
+5. Primary Key and Required is available
 
 What are different types of Retention Policy?<br>
 - Individual Record
