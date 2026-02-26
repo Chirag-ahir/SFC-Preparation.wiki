@@ -1,5 +1,8 @@
 SFMC Playlist: https://www.youtube.com/watch?v=GgjB1856y6M&list=PLb9ia6Q-jyuX8N_RmPpO1lgVODSyASUKk### ### 
 
+What is IP Warming?<br>
+IP Warming is the process of gradually increasing email volume from a new dedicated IP address over 4-6 weeks to establish a positive sender reputation
+
 What is the Difference between Subscriber and Contact?<br>
 Subscriber is a person who opted in to receive marketing communication from you company (email level identity) while contact is a broad, cross-channel profile representing any individual in your system.
 
