@@ -72,3 +72,10 @@ What are different types of Retention Policy?<br>
 - All records and data extensions
 - All records
 
+What are different categories of Data Extension?<br>
+- Normal DE - Data Extension created for dedicated Business Units
+- Shared DE - Data Extension that can be used among different Business Units
+- Synchronized DE - Data Extension which data comes from Salesforce
+
+
+
