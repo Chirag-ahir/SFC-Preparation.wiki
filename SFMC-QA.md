@@ -122,3 +122,5 @@ Contact Evaluation determines which records from entry source enter a journey ba
 What is Exit Criteria?<br>
 Exit Criteria is a configuration setting that automatically removes contacts from a journey when they meet specific conditions, such as making a purchase or generating revenue, It basically help in preventing unnecessary communication.
 
+What is Goal?<br>
+Goal is a measurable objective defined for a specific campaign, allowing marketers to evaluate performance, track ROI, and automatically measure how many contacts reach the desired milestone.
