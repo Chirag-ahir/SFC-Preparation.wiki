@@ -111,5 +111,11 @@ Send throttling is a feature that restricts the speed and volume of email or mob
 What is List Detective?<br>
 List Detective is a built-in, automated data hygiene tool that scans email addresses during import and before sending to identify and exclude invalid and inactive email addresses.
 
+What are three different types of splits in Journey Builder?<br>
+- Decision Split: Creates different paths based on specific criteria or attributes.
+- Engagement Split: Evaluates if a contact opened an email, clicked a link, or if an email bounced, creating "Yes" or "No" paths based on interaction.
+- Random Split: Divides contacts randomly into up to 10 different paths, ideal for A/B testing or split testing different content.
 
+What is Contact Evaluation?<br>
+Contact Evaluation determines which records from entry source enter a journey based on whether you choose to evaluate "All Records", "Only new records" or "New and re-entering records"
 
