@@ -117,5 +117,8 @@ What are three different types of splits in Journey Builder?<br>
 - Random Split: Divides contacts randomly into up to 10 different paths, ideal for A/B testing or split testing different content.
 
 What is Contact Evaluation?<br>
-Contact Evaluation determines which records from entry source enter a journey based on whether you choose to evaluate "All Records", "Only new records" or "New and re-entering records"
+Contact Evaluation determines which records from entry source enter a journey based on whether you choose to evaluate "All Records", "Only new records" or "New and re-entering records".
+
+What is Exit Criteria?<br>
+Exit Criteria is a configuration setting that automatically removes contacts from a journey when they meet specific conditions, such as making a purchase or generating revenue, It basically help in preventing unnecessary communication.
 
