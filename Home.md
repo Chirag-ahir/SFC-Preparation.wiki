@@ -12,4 +12,6 @@ Welcome to the SFC-Preparation wiki!
 
 ERD (Enterprise Resource Diagram) Diagram Tool: https://online.visual-paradigm.com/
 
-SFC Structure: https://lucid.app/lucidspark/51acd441-9504-4e0b-88fe-c7a38dcc1e70/edit?viewport_loc=-9730%2C2208%2C11586%2C5506%2C0_0&invitationId=inv_bfdc1851-b759-4754-88fe-98749948b78f
+SFC Structure: https://lucid.app/lucidspark/51acd441-9504-4e0b-88fe-c7a38dcc1e70/edit?view_items=PGSLC4~_MsbP&page=0_0&invitationId=inv_bfdc1851-b759-4754-88fe-98749948b78f
+
+<img width="1182" height="735" alt="image" src="https://github.com/user-attachments/assets/ebc24272-10fb-44f9-aa0e-cbaec8166c1f" />
