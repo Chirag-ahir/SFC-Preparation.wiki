@@ -4,6 +4,10 @@ Field level security is a third part of data level security model in salesforce 
 1. For multiple fields on a single permission set or profile.(By going to particular profile or permission set)
 2. For a single field on all profiles (By going to particular field)
 
+
+<img width="1052" height="480" alt="image" src="https://github.com/user-attachments/assets/55255877-7add-42ed-9b66-17799c7baf6d" />
+
+
 <b>Method 1: By going to particular field</b><br>
 
 STEP1: Go to particular object field for which you want to set field level security
