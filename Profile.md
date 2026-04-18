@@ -19,6 +19,7 @@ You can assign standard object and custom object permissions on profile
 
 <img width="924" height="152" alt="image" src="https://github.com/user-attachments/assets/d656c2d7-3a19-40d1-8b6f-b765e849733f" />
 
+
 Best practices of profile:
 - Adopt the principle of least privilege.<br>
 - Minimize the number of profiles in system.
