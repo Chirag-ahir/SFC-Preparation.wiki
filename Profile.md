@@ -1,4 +1,4 @@
-Definition: Profile is a collection of permission and settings that determines what user will be able to do and what user will be able to see.<br>
+Definition: Profile is a collection of permission and settings that determines what user will be able to do and what user will be able to see. You can create 1000 new custom profiles into system <br> 
 
 Things you can control using Profile:<br>
 - Administrative Permissions<br>
@@ -19,7 +19,7 @@ You can assign standard object and custom object permissions on profile
 
 <img width="924" height="152" alt="image" src="https://github.com/user-attachments/assets/d656c2d7-3a19-40d1-8b6f-b765e849733f" />
 
-
+<br>
 Best practices of profile:
 - Adopt the principle of least privilege.<br>
 - Minimize the number of profiles in system.
@@ -27,6 +27,7 @@ Best practices of profile:
 - Give description and proper naming conventions.
 - Secure profiles with Login IP ranges and Login Hours.
 - Regularly audit profiles and clean up unused profiles to improve performance.
+- Do not clone standard profile unnecessarily. 
 - Leverage enhanced profile view by enabling it under user management settings.
 
 Important points about profile:<br>
