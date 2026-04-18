@@ -49,6 +49,16 @@ STEP3: Here you can modify Field Permissions by specifying Read Access and Edit 
 ![image](https://github.com/Chirag-ahir/SFC-Preparation/assets/72852725/c78e4299-580d-41c2-9d5d-8410e04e06a2)
 
 
+You can control field properties from page layout <br>
+
+<img width="1114" height="483" alt="image" src="https://github.com/user-attachments/assets/fd00cd82-fc82-4467-875a-5a6d81f86b43" />
+
+
+You can control field properties from Lightning Record Page<br>
+
+<img width="1036" height="426" alt="image" src="https://github.com/user-attachments/assets/6d65c134-41f8-4189-8ca8-dde27c0bf81c" />
+
+
 <b><u>Consideration and Best practice for sharing rules</u></b>
 - You can not edit field level access for any standard fields
 - Field accessibility is a one place where you can modify all the field at once for all different profile.
