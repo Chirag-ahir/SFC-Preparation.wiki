@@ -11,4 +11,4 @@ Restriction Rules is a security feature that allow administrators to restrict da
 Salesforce restriction rules directly affect and override existing sharing settings. While organization-wide defaults (OWD) and sharing rules grant access, restriction rules act as a final filter, removing access to specific records for targeted users. They permanently filter data in list views, reports, lookups, and searches <br>
 
 
-<img width="1872" height="728" alt="image" src="https://github.com/user-attachments/assets/a3a3b077-1d20-4f42-994c-fda82a4ccbd1" />
+<img width="1672" height="528" alt="image" src="https://github.com/user-attachments/assets/a3a3b077-1d20-4f42-994c-fda82a4ccbd1" />
