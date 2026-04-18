@@ -15,6 +15,19 @@ Things you can control using Profile:<br>
 - Custom Object Permissions (Read | Create | Edit | Delete | View All | Modify All)<br>
 - Tab Settings (Tab Hidden | Default Off | Default On)
 
+You can assign standard object and custom object permissions on profile
+
+<img width="924" height="152" alt="image" src="https://github.com/user-attachments/assets/d656c2d7-3a19-40d1-8b6f-b765e849733f" />
+
+Best practices of profile:
+- Adopt the principle of least privilege.<br>
+- Minimize the number of profiles in system.
+- User permission sets to open up access for users.
+- Give description and proper naming conventions.
+- Secure profiles with Login IP ranges and Login Hours.
+- Regularly audit profiles and clean up unused profiles to improve performance.
+- Leverage enhanced profile view by enabling it under user management settings.
+
 Important points about profile:<br>
 - Single user only assigned to single profile but a single profile can be assigned to multiple users<br>
 - You can not customize anything in standard profile<br>
