@@ -1,6 +1,6 @@
 Welcome to the SFC-Preparation wiki!
-- CRT101: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201">Salesforce Admin Certification ~ Salesforce Certified Platform Administrator</a>
-- CRT211: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin2---Plat-Admn-301">Salesforce Advanced Admin Certification ~ Salesforce Certified Platform Administrator II</a>
+- ADM101: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201">Salesforce Admin Certification ~ Salesforce Certified Platform Administrator</a>
+- ADM211: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin2---Plat-Admn-301">Salesforce Advanced Admin Certification ~ Salesforce Certified Platform Administrator II</a>
 - CRT250: <a href="https://trailhead.salesforce.com/fr/credentials/marketingcloudadministrator">Certified Marketing Cloud Engagement Administrator</a>
 - CRT261: <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-service-cloud-consultant-credential">Salesforce Service Cloud Consultant Certificate</a>
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
@@ -8,6 +8,8 @@ Welcome to the SFC-Preparation wiki!
 - <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce Certified AI Specialist ~ Agentforce Specialist</a>
 - <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Data-Cloud-Consultant-Exam-Guide">Salesforce Certified Data Cloud Consultant</a>
 - ADM202: <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-App-Builder-Exam-Guide">Salesforce Certified Platform App Builder</a>
+- MC202: <a href="https://trailheadacademy.salesforce.com/certificate/exam-mc-email---MC-202"> Salesforce Certified Marketing Cloud Email Specialist</a>
+
 
 
 ERD (Enterprise Resource Diagram) Diagram Tool: https://online.visual-paradigm.com/
