@@ -51,6 +51,16 @@ Go to service agent profile and make the tab visibility as default off of Omni S
 ![image](https://github.com/user-attachments/assets/759932f5-da02-4800-b12d-285a184b83dd)
 
 What is agent capacity?<br>
-Agent Capacity in Omni-Channel refers to the amount of "work" a customer service agent can handle at any given time.
+Agent Capacity refers to the amount of "work" a agent can handle at any given time.
+
+Work Item Size – Work Item Size defines how much weight each item consumes from Agent capacity 
+Suppose Agent Capacity is 20 and Work Item Size is 5, then agent can handle 4 Work Item.
+
+Routing Model – Routing Model used to distribute work to agents and it determines which available agent receives a new work item first. There are two models Least Active and Most Active.
+
+Least Active – Work is routed to the agent who has the lowest total number of open work items.
+
+Most Active – Work is routed to the agent who has greatest  difference between their total work capacity and capacity they are currently using.
+
 
 https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/service_presence_administrators.pdf
