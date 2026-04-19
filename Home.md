@@ -1,9 +1,9 @@
 Welcome to the SFC-Preparation wiki!
 - ADM101: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin---Plat-Admn-201">Salesforce Admin Certification ~ Salesforce Certified Platform Administrator</a>
 - ADM211: <a href="https://trailheadacademy.salesforce.com/certificate/exam-platform-admin2---Plat-Admn-301">Salesforce Advanced Admin Certification ~ Salesforce Certified Platform Administrator II</a>
-- MCE-Admn-201: <a href="https://trailheadacademy.salesforce.com/certificate/exam-mce-admin---MCE-Admn-201">Certified Marketing Cloud Engagement Administrator</a>
 - CRT261: <a href="https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-service-cloud-consultant-credential">Salesforce Service Cloud Consultant Certificate</a>
 - CRT251: <a href="https://trailhead.salesforce.com/en/credentials/salescloudconsultant">Salesforce Sales Cloud Consultant Certificate</a>
+- MCE-Admn-201: <a href="https://trailheadacademy.salesforce.com/certificate/exam-mce-admin---MCE-Admn-201">Certified Marketing Cloud Engagement Administrator</a>
 - <a href="https://trailhead.salesforce.com/en/credentials/aiassociate">Salesforce Certified AI Associate</a>
 - <a href="https://trailhead.salesforce.com/en/credentials/aispecialist">Salesforce Certified AI Specialist ~ Agentforce Specialist</a>
 - <a href="https://trailhead.salesforce.com/help?article=Salesforce-Certified-Data-Cloud-Consultant-Exam-Guide">Salesforce Certified Data Cloud Consultant</a>
