@@ -4,6 +4,7 @@ STEP 1: You need to enable Sales Territory from Setup
 
 <img width="1524" height="481" alt="image" src="https://github.com/user-attachments/assets/f3e00df9-e7c3-4eb2-89aa-507c323d3eae" />
 
+
 STEP 2: Create Territory Types and assign priorities to each territory type
 
 <img width="1415" height="497" alt="image" src="https://github.com/user-attachments/assets/feae4d96-1d34-4cd7-a285-e83f5c1fd25b" />
